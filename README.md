@@ -50,6 +50,8 @@ El sistema reúne a dos agentes especializados que trabajan en conjunto para aco
 │   ├── oratoria/                 # Técnicas naturales y ejercicios
 │   └── entrevistas/              # Guía de entrevista excelente, banco de preguntas y rúbrica
 ├── templates/                    # CV ATS, plan de reinserción, informes de sesión
+├── cv-versiones/                 # CV maestro, versiones por cargo y por postulación + índice
+│   └── linkedin/                 # Perfil de LinkedIn como fuente de referencia
 └── .claude/
     ├── agents/                   # Subagentes tomas y elena
     ├── skills/                   # Habilidades de los agentes (7 skills)
@@ -117,6 +119,10 @@ Ciclo de trabajo:
 
 - **Claude Code**: los subagentes `tomas` y `elena` están en `.claude/agents/`. Ejemplo: *"Usa a Tomás para preparar mi primera sesión de reinserción"*.
 - **Cualquier LLM**: copia `agents/<agente>/system-prompt.md` como *system prompt* y adjunta como contexto los archivos de `training/` indicados en `agents/<agente>/agent.yaml`.
+
+## 📂 Versiones de CV
+
+La carpeta [`cv-versiones/`](cv-versiones/README.md) ordena todos los CVs: **LinkedIn → CV maestro → versión base por cargo → versión por postulación**, con un [índice](cv-versiones/indice.md) que registra a qué empresa se envió cada versión y con qué resultado. Los datos de contacto reales nunca se suben: van en un archivo local ignorado por git.
 
 ## 📚 Contenidos de entrenamiento
 

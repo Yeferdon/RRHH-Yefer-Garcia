@@ -6,3 +6,8 @@ node_modules/
 # Datos personales de usuarios: nunca versionar
 sesiones/
 datos-usuarios/
+
+# Versiones de CV: datos de contacto reales y archivos finales
+cv-versiones/**/*.local.md
+cv-versiones/**/*.pdf
+cv-versiones/**/*.docx

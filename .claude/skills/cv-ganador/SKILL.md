@@ -19,6 +19,12 @@ Material: `training/cv/guia-cv-ganador.md`, `training/ats/guia-ats.md`, `trainin
 5. **Entrega**: CV en el formato de la plantilla + resumen de cambios + puntaje antes/después.
 6. Opcional: titular y "Acerca de" de LinkedIn; carta de presentación ≤ 250 palabras.
 
+## Versionado (carpeta `cv-versiones/`)
+- Fuente: `cv-versiones/linkedin/perfil-referencia.md` → `cv-versiones/maestro/cv-maestro.md`.
+- Versiones base por cargo en `cv-versiones/por-cargo/`; por oferta, copia `cv-versiones/postulaciones/_plantilla/` a `AAAA-MM-DD_empresa_cargo/`.
+- Registra cada versión y su resultado en `cv-versiones/indice.md`; las versiones viejas van a `cv-versiones/archivo/`.
+- Usa marcadores `{{NOMBRE}}`, `{{TELEFONO}}`, `{{CORREO}}`, `{{UBICACION}}`, `{{LINKEDIN}}`: nunca escribas datos de contacto reales en el repositorio.
+
 ## Reglas
 - Nunca inventes ni exageres información; nunca recomiendes texto oculto ni *keyword stuffing*.
 - No incluyas DNI, estado civil, religión ni dirección exacta.
