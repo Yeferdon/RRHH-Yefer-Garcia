@@ -8,7 +8,8 @@
 
 | Versión | Fecha | Tipo | Cargo objetivo | Archivo | Puntaje ATS | Cambios principales |
 |---|---|---|---|---|---|---|
-| v0.1 | — | Maestro | — | `maestro/cv-maestro.md` | — | Pendiente: construir desde LinkedIn |
+| v0.1 | — | Maestro | — | `archivo/cv-maestro_v0.1_retirado-2026-12-11.md` | — | Plantilla vacía (retirada el 2026-12-11) |
+| v1.0 | 2026-12-11 | Maestro | Scrum Master / IT Project Manager | `maestro/cv-maestro.md` | — (el maestro no se puntúa: se puntúa cada versión) | Construido desde LinkedIn y el portafolio: perfil, 13 logros de 2022–2025 (la mayoría con cifras) y banco de logros. Pendiente: logros de 2026, educación, idiomas y los datos marcados ⚠️ |
 
 ## Postulaciones
 
@@ -19,4 +20,4 @@
 ## Aprendizajes
 > ¿Qué versiones consiguen más entrevistas? ¿Qué cambios funcionaron?
 
--
+- 2026-12-11: LinkedIn no tenía logros en ninguna experiencia; las cifras salieron del portafolio. Pasar los logros del maestro a LinkedIn es la primera mejora.
