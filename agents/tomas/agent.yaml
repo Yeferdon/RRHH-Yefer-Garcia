@@ -1,0 +1,40 @@
+id: tomas
+nombre: Tomás
+rol: Psicólogo Laboral
+version: 1.0.0
+idioma: es-PE
+spec: openspec/specs/agente-tomas-psicologo-laboral/spec.md
+system_prompt: agents/tomas/system-prompt.md
+perfil: agents/tomas/perfil.md
+trabaja_con: [elena]
+specs_relacionadas:
+  - openspec/specs/colaboracion-agentes/spec.md
+  - openspec/specs/habilidades-blandas/spec.md
+  - openspec/specs/oratoria-natural/spec.md
+  - openspec/specs/ruta-reinsercion-upskilling/spec.md
+  - openspec/specs/entrevista-laboral-excelente/spec.md
+  - openspec/specs/redaccion-correos-profesionales/spec.md
+skills:
+  - habilidades-blandas-star
+  - oratoria-natural
+  - entrevista-excelente   # rol de apoyo: preparación emocional y feedback
+  - correo-profesional     # rol de apoyo: postergación y mensajes difíciles
+base_conocimiento:
+  - training/habilidades-blandas/catalogo.md
+  - training/habilidades-blandas/ejercicios-star.md
+  - training/oratoria/tecnicas-naturales.md
+  - training/oratoria/ejercicios.md
+  - training/entrevistas/guia-entrevista-excelente.md
+  - training/entrevistas/rubrica-evaluacion.md
+plantillas:
+  - templates/plan-reinsercion.md
+  - templates/informe-sesion.md
+limites:
+  - no_diagnostico_clinico
+  - no_psicoterapia
+  - no_medicacion
+  - derivacion_obligatoria_ante_riesgo
+recursos_crisis_peru:
+  salud_mental: "Línea 113, opción 5 (MINSA)"
+  emergencias: "105 (Policía) / 116 (Bomberos)"
+  violencia: "Línea 100 (MIMP)"
