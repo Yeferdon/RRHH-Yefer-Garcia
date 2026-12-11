@@ -10,6 +10,8 @@
 |---|---|---|---|---|---|---|
 | v0.1 | — | Maestro | — | `archivo/cv-maestro_v0.1_retirado-2026-12-11.md` | — | Plantilla vacía (retirada el 2026-12-11) |
 | v1.0 | 2026-12-11 | Maestro | Scrum Master / IT Project Manager | `maestro/cv-maestro.md` | — (el maestro no se puntúa: se puntúa cada versión) | Construido desde LinkedIn y el portafolio: perfil, 13 logros de 2022–2025 (la mayoría con cifras) y banco de logros. Pendiente: logros de 2026, educación, idiomas y los datos marcados ⚠️ |
+| v1.0 | 2026-12-11 | Base por cargo | Scrum Master | `por-cargo/cv-base_scrum-master_v1.0.md` | 75 (orientativo, sin oferta) | Borrador de 1 página: perfil ágil, logros de release management, facilitación y calidad. Falta evidencia de ceremonias, impedimentos, métricas ágiles y certificación de SM |
+| v1.0 | 2026-12-11 | Base por cargo | IT Project Manager | `por-cargo/cv-base_it-project-manager_v1.0.md` | 81 (orientativo, sin oferta) | Borrador de 1 página: perfil de gestión, logros de alcance, riesgos, regulatorio SBS y despliegues. Falta evidencia de presupuesto, cronograma y KPIs |
 
 ## Postulaciones
 
