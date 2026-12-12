@@ -80,6 +80,8 @@ Fuente: certificados y constancias de trabajo, diplomas y CVs anteriores de la p
 - **Inglés:** intermedio (un CV anterior dice B1; también italiano A1).
 - **Nuevo posicionamiento de la app (rediseño, 2023–2024):** con la nueva imagen se integró de forma temprana el 40 % de los bloques de features principales, el 62 % de los flujos de afiliación (cuentas, Plin, tarjetas, etc.) y el 27 % de los pagos rápidos (atajos de pagos Plin y transferencias).
 - **Lector QR (2023):** fue en Entelgy.
+- **Amaris – tamaño del equipo:** 9 personas (sin nombrar al cliente).
+- **BBVA – células que dirigió:** UX, equipo de desarrollo, QA, stakeholders y legal, todas dentro de cada proyecto.
 
 ### Proyectos del portafolio (fuente de logros)
 | Año | Proyecto | Rol indicado | Meta | Resultado publicado | Tecnologías | Empresa probable |

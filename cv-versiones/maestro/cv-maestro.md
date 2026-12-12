@@ -1,5 +1,5 @@
 <!--
-Versión: v2.1 · Fecha: 2026-12-12 · Fuentes: linkedin/perfil-referencia.md + documentos de la persona (certificados de trabajo, diplomas y CVs anteriores, revisados el 2026-12-12)
+Versión: v2.2 · Fecha: 2026-12-12 · Fuentes: linkedin/perfil-referencia.md + documentos de la persona (certificados de trabajo, diplomas y CVs anteriores, revisados el 2026-12-12)
 El CV maestro reúne TODA la experiencia y TODOS los logros (puede ser largo).
 Las versiones por cargo y por postulación se recortan desde aquí.
 Las marcas ⚠️ y [PENDIENTE] son datos por confirmar con la persona: NO se copian a una versión para enviar hasta resolverlos.
@@ -7,6 +7,7 @@ Las marcas ⚠️ y [PENDIENTE] son datos por confirmar con la persona: NO se co
 Cambios desde v1.1 (MAYOR): se agrega CORE como experiencia; fechas y cargos según los certificados de trabajo; certificaciones con nombre,
 fecha y horas según los diplomas; logros de BBVA ordenados por rol con los datos de los CVs anteriores; inglés intermedio (B1).
 Cambios desde v2.0 (MENOR): porcentajes del rediseño de la app explicados (afiliación y pagos rápidos) y lector QR asignado a Entelgy, ambos confirmados por la persona.
+Cambios desde v2.1 (MENOR): equipo de 9 personas en Amaris y composición de las células de BBVA (UX, desarrollo, QA, stakeholders y legal), confirmados por la persona.
 Regla de cargos: se usa el cargo del certificado de trabajo (verificable por un reclutador). Los roles por proyecto van dentro de los logros.
 -->
 
@@ -22,8 +23,8 @@ Profesional de TI con 5 años en el desarrollo y la entrega de productos digital
 
 **Gestor de proyecto y responsable de Scrum** | Amaris Consulting (Part of Mantu) | Lima (híbrido) | 10/2026 – Actualidad
 Consultora tecnológica internacional. Cliente: gran empresa peruana de importación y exportación (comercio exterior).
-- Gestiono como Scrum Master y gestor de proyecto el desarrollo de soluciones de inteligencia artificial y sistemas basados en NestJS para el cliente, con historias de usuario, dirección técnica y coaching ágil del equipo.
-- [PENDIENTE (opcional): tamaño del equipo, duración de los sprints y un resultado medible]
+- Gestiono como Scrum Master y gestor de proyecto a un equipo de 9 personas en el desarrollo de soluciones de inteligencia artificial y sistemas basados en NestJS para el cliente, con historias de usuario, dirección técnica y coaching ágil del equipo.
+- [PENDIENTE (opcional): duración de los sprints y un resultado medible]
 
 **Consultor de IA y automatización** | Profesional independiente | Lima (remoto) | 02/2026 – 09/2026
 Soluciones de inteligencia artificial y automatización para pequeñas y medianas empresas.
@@ -35,7 +36,7 @@ Soluciones de inteligencia artificial y automatización para pequeñas y mediana
 Banca digital (app móvil y web).
 - Aseguré el cumplimiento de un requerimiento regulatorio inamovible de la SBS liderando el despliegue de los nuevos motores de procesamiento de documentos y estados de cuenta (EECC) de cuentas y tarjetas; apliqué fast tracking y la salida a producción se dio dentro del plazo legal (2025).
 - Mitigué los riesgos por dependencia entre proyectos regulatorios paralelos, gestionando la integración de la capa frontal con 98 servicios de backend, arquitecturas Big Data y hosts internos; el nuevo EECC de cuentas quedó en producción sin deuda técnica (2025).
-- Lideré células ágiles multidisciplinarias, gestionando la estimación de tiempos, las restricciones y el control del alcance en coordinación directa con los service owners y el cliente (2025).
+- Lideré células ágiles multidisciplinarias (UX, desarrollo, QA, stakeholders de negocio y legal) dentro de cada proyecto, gestionando la estimación de tiempos, las restricciones y el control del alcance en coordinación directa con los service owners y el cliente (2025).
 - Gestioné como Release Manager las nuevas versiones de la app (Kanban, Jenkins), priorizando proyectos y coordinando incidencias con reliability; con el equipo resolvimos el 40 % de los bugs críticos identificados en varias versiones y la calificación subió 0,2 en Play Store y 0,4 en App Store (2024–2025).
 - Lideré como Tech Lead Manager el evolutivo técnico del chatbot GLOMO en la nube (Azure, AWS), superando bloqueos de infraestructura: el tiempo de inicio bajó de 7 a 4 segundos (-43 %) y el procesamiento de consultas, 2 segundos (2025).
 - Diseñé y lideré como Tech Lead la implementación de simuladores de tokenización segura para OTP por QR (Lit Element, GraphQL, microservicios), certificando la arquitectura con Seguridad Bancaria y habilitando la validación del medio de seguridad para las áreas de calidad (2024).
@@ -81,13 +82,13 @@ Banca digital (app móvil y web).
 ### Banco de logros (todos, aunque no entren en una versión)
 | Logro | Experiencia | Competencia / keyword | ¿Cuantificado? | Fuente |
 |---|---|---|---|---|
-| Soluciones de IA y sistemas NestJS para una gran empresa de comercio exterior (cliente no nombrado) | Amaris · 2026 | Scrum, gestión de proyectos, IA, NestJS | ❌ | Persona |
+| Soluciones de IA y sistemas NestJS para una gran empresa de comercio exterior (cliente no nombrado), con un equipo de 9 personas | Amaris · 2026 | Scrum, gestión de proyectos, IA, NestJS | ✅ 9 personas | Persona |
 | Automatización de reportes, inventario, WhatsApp y pedidos para pymes | Independiente · 2026 | Automatización, integraciones, datos | ❌ | Persona |
 | Sistema de agentes de IA con planificación y revisión previa | Independiente · 2026 | Agentes de IA, diseño de procesos | ❌ | Persona |
 | App móvil de finanzas personales | Independiente · 2026 | Desarrollo móvil | ❌ | Persona |
 | Cumplimiento SBS: nuevos motores de documentos y EECC en producción dentro del plazo legal (fast tracking) | BBVA · 2025 · IT PM | Cumplimiento regulatorio, gestión de plazos | ✅ plazo legal cumplido | CV anterior + portafolio |
 | Integración de la capa frontal con 98 servicios de backend, Big Data y hosts; riesgos entre proyectos paralelos mitigados; sin deuda técnica | BBVA · 2025 · IT PM | Gestión de riesgos, dependencias, integración | ✅ 98 servicios | CV anterior + portafolio |
-| Células ágiles: estimación, restricciones y control de alcance con service owners y cliente | BBVA · 2025 · IT PM | Liderazgo de equipos, alcance, stakeholders | ❌ (¿tamaño de las células?) | CV anterior |
+| Células ágiles multidisciplinarias (UX, desarrollo, QA, stakeholders y legal): estimación, restricciones y control de alcance | BBVA · 2025 · IT PM | Liderazgo de equipos, alcance, stakeholders | ✅ 5 frentes | CV anterior + persona |
 | Release management: con el equipo, 40 % de bugs críticos; +0,2 Play Store, +0,4 App Store | BBVA · 2024–2025 · Release Manager | Release management, Kanban, Jenkins | ✅ (equipo) | Portafolio + CV + persona |
 | Chatbot GLOMO: inicio de 7 a 4 s (-43 %); -2 s en consultas | BBVA · 2024–2025 · Tech Lead Manager | Liderazgo técnico, rendimiento, cloud | ✅ | Portafolio + CV |
 | Simuladores de tokenización OTP certificados con Seguridad Bancaria | BBVA · 2024–2025 · Tech Lead | Seguridad, arquitectura | ✅ 100 % desplegado | Portafolio + CV |
@@ -101,4 +102,5 @@ Banca digital (app móvil y web).
 | Gitflow en el 80 % de los repositorios principales de StarMeUp | Globant · 2021–2022 | Control de versiones, gestión del cambio | ✅ 80 % | Portafolio + CV |
 
 ### Preguntas pendientes
-1. **Opcional:** tamaño de las células que lideraste en BBVA y de tu equipo en Amaris; cifras de la consultoría.
+1. **Opcional:** duración de los sprints y un resultado medible en Amaris.
+2. **Opcional, consultoría:** número de negocios atendidos y de procesos automatizados; horas ahorradas por semana; reducción de errores; tiempo de respuesta antes y después.
