@@ -21,7 +21,7 @@
 | v2.1 | 2026-12-12 | Maestro | Scrum Master / IT Project Manager | `archivo/cv-maestro_v2.1_retirado-2026-12-12.md` | — | MENOR: rediseño de la app con sus 3 cifras explicadas (40 % bloques principales, 62 % flujos de afiliación, 27 % atajos de pagos rápidos); lector QR en Entelgy. Sin datos pendientes de confirmar |
 | v2.1 | 2026-12-12 | Base por cargo | Scrum Master | `archivo/cv-base_scrum-master_v2.1_retirado-2026-12-12.md` | 78 (Elena, orientativo, sin oferta; no se recalculó) | MENOR: logro del lector QR en Entelgy (facilitación ágil) |
 | v2.1 | 2026-12-12 | Base por cargo | IT Project Manager | `archivo/cv-base_it-project-manager_v2.1_retirado-2026-12-12.md` | 80 (Elena, orientativo, sin oferta; no se recalculó) | MENOR: logro del lector QR en Entelgy |
-| v2.2 | 2026-12-12 | Maestro | Scrum Master / IT Project Manager | `maestro/cv-maestro.md` | — | MENOR: equipo de 9 personas en Amaris; células de BBVA con UX, desarrollo, QA, stakeholders y legal. Opcional: cifras de la consultoría |
+| v2.2 | 2026-12-12 | Maestro | Scrum Master / IT Project Manager | `maestro/cv-maestro.md` | — | MENOR: equipo de 9 personas en Amaris; células de BBVA con UX, desarrollo, QA, stakeholders y legal. La consultoría queda sin cifras (la persona no las tiene) |
 | v2.2 | 2026-12-12 | Base por cargo | Scrum Master | `por-cargo/cv-base_scrum-master_v2.2.md` | 78 (Elena, orientativo, sin oferta; no se recalculó) | MENOR: equipo de 9 en Amaris y composición de las células de BBVA |
 | v2.2 | 2026-12-12 | Base por cargo | IT Project Manager | `por-cargo/cv-base_it-project-manager_v2.2.md` | 80 (Elena, orientativo, sin oferta; no se recalculó) | MENOR: equipo de 9 en Amaris y composición de las células de BBVA |
 

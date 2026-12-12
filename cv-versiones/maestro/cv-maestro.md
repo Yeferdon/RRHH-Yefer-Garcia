@@ -28,7 +28,7 @@ Consultora tecnológica internacional. Cliente: gran empresa peruana de importac
 
 **Consultor de IA y automatización** | Profesional independiente | Lima (remoto) | 02/2026 – 09/2026
 Soluciones de inteligencia artificial y automatización para pequeñas y medianas empresas.
-- Automaticé procesos operativos de pymes (reportes, inventario, atención al cliente por WhatsApp y organización de pedidos) con integraciones y automatización de datos, logrando ahorro de horas, menos errores, menor tiempo de respuesta y estadísticas de cada proceso. [PENDIENTE (opcional): cifras]
+- Automaticé procesos operativos de pymes (reportes, inventario, atención al cliente por WhatsApp y organización de pedidos) con integraciones y automatización de datos, logrando ahorro de horas, menos errores, menor tiempo de respuesta y estadísticas de cada proceso.
 - Diseñé un sistema de agentes de IA que organiza el trabajo de un equipo con un flujo de planificación y revisión antes de ejecutar cada tarea.
 - Construí una app móvil de finanzas personales.
 
@@ -103,4 +103,4 @@ Banca digital (app móvil y web).
 
 ### Preguntas pendientes
 1. **Opcional:** duración de los sprints y un resultado medible en Amaris.
-2. **Opcional, consultoría:** número de negocios atendidos y de procesos automatizados; horas ahorradas por semana; reducción de errores; tiempo de respuesta antes y después.
+- Consultoría independiente: la persona no tiene cifras (2026-12-12). El logro queda cualitativo; en entrevista, explicarlo con un ejemplo concreto de antes y después.
