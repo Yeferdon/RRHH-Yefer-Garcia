@@ -1,11 +1,12 @@
 <!--
-Versión: v2.0 · Fecha: 2026-12-12 · Fuentes: linkedin/perfil-referencia.md + documentos de la persona (certificados de trabajo, diplomas y CVs anteriores, revisados el 2026-12-12)
+Versión: v2.1 · Fecha: 2026-12-12 · Fuentes: linkedin/perfil-referencia.md + documentos de la persona (certificados de trabajo, diplomas y CVs anteriores, revisados el 2026-12-12)
 El CV maestro reúne TODA la experiencia y TODOS los logros (puede ser largo).
 Las versiones por cargo y por postulación se recortan desde aquí.
 Las marcas ⚠️ y [PENDIENTE] son datos por confirmar con la persona: NO se copian a una versión para enviar hasta resolverlos.
 🔒 Cliente de Amaris: NO se nombra (sin autorización escrita). Se describe por su sector.
 Cambios desde v1.1 (MAYOR): se agrega CORE como experiencia; fechas y cargos según los certificados de trabajo; certificaciones con nombre,
 fecha y horas según los diplomas; logros de BBVA ordenados por rol con los datos de los CVs anteriores; inglés intermedio (B1).
+Cambios desde v2.0 (MENOR): porcentajes del rediseño de la app explicados (afiliación y pagos rápidos) y lector QR asignado a Entelgy, ambos confirmados por la persona.
 Regla de cargos: se usa el cargo del certificado de trabajo (verificable por un reclutador). Los roles por proyecto van dentro de los logros.
 -->
 
@@ -41,9 +42,10 @@ Banca digital (app móvil y web).
 - Coordiné como Agile Facilitator con equipos holding corporativos la resolución de incidencias de severidad alta en flujos monetarios core; como equipo resolvimos el 40 % y automatizamos pruebas de extremo a extremo (e2e) en 12 funcionalidades principales (Lit Element, Polymer, Jest) (2023–2024).
 - Integré el 100 % de los criterios de accesibilidad propuestos (WCAG) en los flujos de contratación y renovación de préstamos, resolviendo limitaciones de infraestructura; fue la primera funcionalidad de la app en incluirlos.
 - Rediseñé los flujos de contratación y renovación de préstamos para hacerlos escalables; pasaron a producción con baja deuda técnica e identifiqué vinculaciones cross con ventas digitales.
-- Facilité entregas ágiles con crashing y fast tracking en el rediseño integral de la app (nueva imagen: interfaces, colores e ilustraciones), asegurando la integración temprana del 40 % de los bloques de funcionalidades principales. ⚠️ (dato de tus CVs anteriores; el portafolio agrega 62 % de afiliación y 27 % de pagos rápidos: confirmar antes de usar)
+- Facilité entregas ágiles con crashing y fast tracking en el rediseño integral de la app (nueva imagen: interfaces, colores e ilustraciones), asegurando la integración temprana con la nueva imagen del 40 % de los bloques de funcionalidades principales, el 62 % de los flujos de afiliación (cuentas, Plin, tarjetas) y el 27 % de los atajos de pagos rápidos (pagos Plin y transferencias) (2023–2024).
 
 **Programador Frontend** | Entelgy | Lima | 06/2022 – 08/2023
+- Facilité como Agile Facilitator la corrección del lector QR web del aplicativo bancario (lentitud de escaneo y de redirección): integración al 100 % con los estándares de calidad y deuda técnica eliminada en el corto plazo (Lit Element, Swift, Scrum).
 - Reduje en 35 % los tiempos operativos de los equipos de ingeniería diseñando y desplegando scripts de automatización en Bash para la configuración de entornos nativos y web (GitHub, Angular), con todos los criterios de aceptación cumplidos.
 
 **Desarrollador Frontend** | CORE – Comunicación Responsable (servicios profesionales) | Lima | 04/2022 – 08/2022
@@ -92,13 +94,11 @@ Banca digital (app móvil y web).
 | Con el equipo, 40 % de incidencias de severidad alta en flujos monetarios core; e2e en 12 funcionalidades | BBVA · 2023–2024 · Agile Facilitator | Reliability, coordinación holding, pruebas | ✅ (equipo) | Portafolio + CV + persona |
 | 100 % de estándares WCAG en préstamos; primera funcionalidad en incluirlos | BBVA · 2023–2024 | Accesibilidad, calidad | ✅ | Portafolio + CV |
 | Préstamos escalables en producción con baja deuda técnica; vinculaciones cross | BBVA · 2023–2024 | Análisis de soluciones | ❌ | Portafolio |
-| Rediseño integral de la app: integración temprana del 40 % de los bloques principales (crashing, fast tracking) | BBVA · 2023–2024 | Facilitación ágil, gestión de cronograma | ⚠️ confirmar | CV anterior (40 %); portafolio (40 / 62 / 27 %) |
+| Rediseño integral de la app (crashing, fast tracking): integración temprana del 40 % de los bloques principales, 62 % de los flujos de afiliación (cuentas, Plin, tarjetas) y 27 % de los atajos de pagos rápidos (Plin, transferencias) | BBVA · 2023–2024 | Facilitación ágil, gestión de cronograma | ✅ | Portafolio + CV + persona |
 | -35 % de tiempos operativos con scripts Bash para configurar entornos | Entelgy · 2022–2023 | Automatización, eficiencia | ✅ | Portafolio + CV |
-| Lector QR web: integración al 100 % y deuda técnica eliminada | ⚠️ Entelgy o BBVA · 2023 | Facilitación ágil, calidad | ✅ 100 % | Portafolio |
+| Lector QR web: integración al 100 % y deuda técnica eliminada | Entelgy · 2023 | Facilitación ágil, calidad | ✅ 100 % | Portafolio + persona |
 | Migración total del portal SIB de Buenaventura a nuevas tecnologías: 100 % del valor pactado, mejor rendimiento y SEO | CORE · 2022 | Liderazgo frontend, modernización legacy | ✅ 100 % | Persona + CV + portafolio |
 | Gitflow en el 80 % de los repositorios principales de StarMeUp | Globant · 2021–2022 | Control de versiones, gestión del cambio | ✅ 80 % | Portafolio + CV |
 
 ### Preguntas pendientes
-1. **Rediseño de la app:** ¿confirmas la "integración temprana del 40 % de los bloques de funcionalidades principales" que escribiste en tus CVs anteriores? Los 62 % y 27 % solo están en el portafolio.
-2. **Lector QR (2023):** ¿fue en Entelgy o en BBVA?
-3. **Opcional:** tamaño de las células que lideraste en BBVA y de tu equipo en Amaris; cifras de la consultoría.
+1. **Opcional:** tamaño de las células que lideraste en BBVA y de tu equipo en Amaris; cifras de la consultoría.
