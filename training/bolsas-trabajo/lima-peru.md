@@ -72,8 +72,11 @@ Los bancos publican sus vacantes corporativas (TI, agilidad, datos, riesgos) en 
 | **Scotiabank** | jobs.scotiabank.com (filtra por Perú) + LinkedIn | ✅ Portal activo |
 | **Mibanco** | mibanco.com.pe/trabaja-con-nosotros | ✅ Página activa |
 | **Banco Falabella** | bancofalabella.pe/trabaja-con-nosotros | ✅ Página activa |
-| **BCP (Credicorp)** | Página de empleos de BCP en LinkedIn y sección de empleo de su web | ⚠️ URL del portal no verificada (la ruta /trabaja-con-nosotros de viabcp.com da error 404) |
+| **BCP (Credicorp)** | Selección a través de **ManpowerGroup** (manpowergroup.pe) y de avisos en **Bumeran**; además, su página de empleos en LinkedIn | ⚠️ Canal indicado por la persona. Se vio un aviso de BCP publicado a nombre de Manpower en un agregador; la página de empresa de BCP en Bumeran no tenía avisos al revisar. La ruta /trabaja-con-nosotros de viabcp.com da 404 |
+| **Credicorp Capital** (banca de inversión y bolsa, grupo Credicorp) | credicorpcapital.com/Peru/Bolsa/Paginas/TraNos.aspx: formulario "Trabaje con nosotros" (eliges país y adjuntas el CV) | ✅ Página activa: es una cartera de talento, no una lista de vacantes |
 | **Interbank (Intercorp)** | Página de empleos de Interbank en LinkedIn (33 vacantes publicadas al revisar) | ⚠️ URL del portal no verificada |
+
+💡 **Para BCP:** registra tu CV en ManpowerGroup/Experis (área TI) y crea en Bumeran una alerta con "BCP" + "Scrum" o "proyectos". Cuando un aviso diga "para importante banco", pregunta en la primera llamada quién es el cliente final.
 
 ⚠️ **Cuidado con los avisos "BCP / Interbank / Scotiabank" en agregadores** (Computrabajo, Jooble, Talent.com): suelen ser de empresas tercerizadoras de call center o cobranzas que usan el nombre del banco. Para puestos del banco, postula solo en su portal oficial o en su página de LinkedIn.
 
@@ -163,7 +166,9 @@ Prioriza los canales por **velocidad de respuesta**, no por cantidad de avisos:
 | Workana, Get on Board, Torre | ✅ Activos | Freelance y remoto |
 | Get on Board, Talently | ✅ Activos | Revisados el 2026-12-12 |
 | Portales de carrera: BBVA, Scotiabank, Mibanco, Banco Falabella | ✅ Activos | Revisados el 2026-12-12 |
-| Portales de carrera: BCP, Interbank | ⚠️ URL no verificada | Usar su página de LinkedIn |
+| BCP | ⚠️ Canal según la persona | ManpowerGroup y Bumeran (aviso de BCP a nombre de Manpower visto en un agregador); LinkedIn |
+| Credicorp Capital – "Trabaje con nosotros" | ✅ Activo | Formulario de cartera de talento, revisado el 2026-12-12 |
+| Interbank | ⚠️ URL no verificada | Usar su página de LinkedIn |
 | Michael Page, ManpowerGroup (Experis), Adecco | ✅ Activos | Revisados el 2026-12-12 |
 | Randstad, Hays | ⚠️ No verificados | Sitio sin respuesta al revisar |
 | Aptitus | ⚠️ No incluido | Solo se hallaron referencias antiguas (2018); no se pudo confirmar que siga activo |

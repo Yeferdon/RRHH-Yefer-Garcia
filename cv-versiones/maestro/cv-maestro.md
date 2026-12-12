@@ -1,11 +1,12 @@
 <!--
-Versión: v1.1 · Fecha: 2026-12-12 · Revisado por Elena (honestidad y ATS) y Tomás (historias STAR) · Fuente: linkedin/perfil-referencia.md (LinkedIn + portafolio + respuestas de la persona del 2026-12-12)
+Versión: v2.0 · Fecha: 2026-12-12 · Fuentes: linkedin/perfil-referencia.md + documentos de la persona (certificados de trabajo, diplomas y CVs anteriores, revisados el 2026-12-12)
 El CV maestro reúne TODA la experiencia y TODOS los logros (puede ser largo).
 Las versiones por cargo y por postulación se recortan desde aquí.
 Las marcas ⚠️ y [PENDIENTE] son datos por confirmar con la persona: NO se copian a una versión para enviar hasta resolverlos.
 🔒 Cliente de Amaris: NO se nombra (sin autorización escrita). Se describe por su sector.
-Cambios desde v1.0: logros de Amaris y de la consultoría independiente; calificación de la app en décimas; cifras del 40 % atribuidas al equipo;
-sin estudios superiores (confirmado); SAP retirado; CORE registrado como pendiente (al confirmarlo se agregará como experiencia → v2.0).
+Cambios desde v1.1 (MAYOR): se agrega CORE como experiencia; fechas y cargos según los certificados de trabajo; certificaciones con nombre,
+fecha y horas según los diplomas; logros de BBVA ordenados por rol con los datos de los CVs anteriores; inglés intermedio (B1).
+Regla de cargos: se usa el cargo del certificado de trabajo (verificable por un reclutador). Los roles por proyecto van dentro de los logros.
 -->
 
 **{{NOMBRE}}**
@@ -14,91 +15,90 @@ sin estudios superiores (confirmado); SAP retirado; CORE registrado como pendien
 **SCRUM MASTER | IT PROJECT MANAGER**
 
 **PERFIL PROFESIONAL**
-Scrum Master e IT Project Manager con 5 años de experiencia en el desarrollo y la entrega de productos digitales para banca, tecnología y comercio exterior (BBVA en Perú, Globant, Entelgy, Amaris Consulting). Gestiono el ciclo de vida del software (SDLC) con Scrum y Kanban: historias de usuario, releases, riesgos y dependencias con negocio y equipos transversales. Lideré el despliegue en producción del nuevo motor de Estados de Cuenta de BBVA, con 98 servicios asociados disponibles, y el evolutivo del chatbot de la app, que redujo su tiempo de inicio de 7 a 4 segundos. Hoy gestiono proyectos de inteligencia artificial y automatización. Formación internacional en Gerencia de Proyectos (BSG Institute) y certificaciones en Scrum. Aporto el puente entre la visión del negocio y la ejecución técnica para entregar valor con calidad y bajo riesgo.
+Profesional de TI con 5 años en el desarrollo y la entrega de productos digitales para banca, tecnología y comercio exterior (BBVA en Perú, Globant, Entelgy, Amaris Consulting). Gestiono alcance, riesgos y dependencias en el ciclo de vida del software (SDLC) con Scrum y Kanban, en coordinación con negocio, service owners y equipos técnicos. En BBVA lideré el despliegue del nuevo motor de estados de cuenta exigido por la SBS dentro del plazo legal, integrando la capa frontal con 98 servicios de backend, y el evolutivo del chatbot de la app, cuyo tiempo de inicio bajó de 7 a 4 segundos. Hoy, gestor de proyecto y Scrum Master en proyectos de inteligencia artificial y automatización. Programa Internacional en Gerencia de Proyectos (BSG Institute, 98 PDU reconocidas por el PMI) y certificaciones en Scrum.
 
 **EXPERIENCIA LABORAL**
 
 **Gestor de proyecto y responsable de Scrum** | Amaris Consulting (Part of Mantu) | Lima (híbrido) | 10/2026 – Actualidad
 Consultora tecnológica internacional. Cliente: gran empresa peruana de importación y exportación (comercio exterior).
 - Gestiono como Scrum Master y gestor de proyecto el desarrollo de soluciones de inteligencia artificial y sistemas basados en NestJS para el cliente, con historias de usuario, dirección técnica y coaching ágil del equipo.
-- [PENDIENTE (opcional): tamaño del equipo, duración de los sprints y un resultado medible (entregas a tiempo, velocidad, defectos)]
+- [PENDIENTE (opcional): tamaño del equipo, duración de los sprints y un resultado medible]
 
 **Consultor de IA y automatización** | Profesional independiente | Lima (remoto) | 02/2026 – 09/2026
 Soluciones de inteligencia artificial y automatización para pequeñas y medianas empresas.
-- Automaticé procesos operativos de pymes (reportes, inventario, atención al cliente por WhatsApp y organización de pedidos) con integraciones y automatización de datos, logrando ahorro de horas, menos errores, menor tiempo de respuesta y estadísticas de cada proceso. [PENDIENTE (opcional): cifras, p. ej., n.° de clientes u horas ahorradas por semana]
+- Automaticé procesos operativos de pymes (reportes, inventario, atención al cliente por WhatsApp y organización de pedidos) con integraciones y automatización de datos, logrando ahorro de horas, menos errores, menor tiempo de respuesta y estadísticas de cada proceso. [PENDIENTE (opcional): cifras]
 - Diseñé un sistema de agentes de IA que organiza el trabajo de un equipo con un flujo de planificación y revisión antes de ejecutar cada tarea.
 - Construí una app móvil de finanzas personales.
 
-**Software Analyst – Solutions Development** | BBVA en Perú | Lima (híbrido) | 09/2023 – 01/2026
+**Software Solutions Development Analyst** | BBVA en Perú | Lima (híbrido) | 09/2023 – 01/2026
 Banca digital (app móvil y web).
-- Lideré el despliegue en producción del nuevo motor de documentos y estados de cuenta (EECC) para cuentas, gestionando riesgos de alcance y la dependencia con proyectos regulatorios paralelos; quedó en producción con disponibilidad inicial de 98 servicios asociados y sin deuda técnica. (2025)
-- Lideré como Tech Lead Manager el evolutivo técnico del chatbot GLOMO de la app en la nube (Azure, AWS): el tiempo de inicio bajó de 7 a 4 segundos (-43 %) y el procesamiento de consultas, 2 segundos. (2025)
-- Gestioné el rediseño de pantallas y de la lógica de consumo de los Estados de Cuenta de tarjetas ante un requerimiento regulatorio inamovible de la SBS, y desplegué una nueva versión del motor de documentos para el cliente. (2025)
-- Gestioné como Release Manager las nuevas versiones de la app (Kanban, Jenkins), priorizando proyectos y coordinando incidencias con reliability; con el equipo resolvimos el 40 % de los bugs críticos y la calificación de la app subió 0,2 en Play Store y 0,4 en App Store. (2024)
-- Integré el 100 % de los criterios de accesibilidad propuestos (WCAG, WAVE) en el nuevo flujo de solicitud de productos financieros, resolviendo limitaciones técnicas de infraestructura; fue la primera feature de la app en incluirlos. (2024)
-- Lideré como Tech Lead un generador de tokens QR para OTP (Lit Element, GraphQL, microservicios), desplegado al 100 %, que habilitó la validación del medio de seguridad en el entorno preproductivo. (2024)
-- Rediseñé los flujos de contratación y renovación de préstamos para hacerlos escalables; pasaron a producción con baja deuda técnica e identifiqué vinculaciones cross con ventas digitales. (2024)
-- Implementé la nueva imagen de la app (interfaces, colores e ilustraciones) en el 40 % de los bloques de features principales, el 62 % de las de afiliación y el 27 % de las de pagos rápidos ⚠️ (sin confirmar qué mide el %). (2024)
+- Aseguré el cumplimiento de un requerimiento regulatorio inamovible de la SBS liderando el despliegue de los nuevos motores de procesamiento de documentos y estados de cuenta (EECC) de cuentas y tarjetas; apliqué fast tracking y la salida a producción se dio dentro del plazo legal (2025).
+- Mitigué los riesgos por dependencia entre proyectos regulatorios paralelos, gestionando la integración de la capa frontal con 98 servicios de backend, arquitecturas Big Data y hosts internos; el nuevo EECC de cuentas quedó en producción sin deuda técnica (2025).
+- Lideré células ágiles multidisciplinarias, gestionando la estimación de tiempos, las restricciones y el control del alcance en coordinación directa con los service owners y el cliente (2025).
+- Gestioné como Release Manager las nuevas versiones de la app (Kanban, Jenkins), priorizando proyectos y coordinando incidencias con reliability; con el equipo resolvimos el 40 % de los bugs críticos identificados en varias versiones y la calificación subió 0,2 en Play Store y 0,4 en App Store (2024–2025).
+- Lideré como Tech Lead Manager el evolutivo técnico del chatbot GLOMO en la nube (Azure, AWS), superando bloqueos de infraestructura: el tiempo de inicio bajó de 7 a 4 segundos (-43 %) y el procesamiento de consultas, 2 segundos (2025).
+- Diseñé y lideré como Tech Lead la implementación de simuladores de tokenización segura para OTP por QR (Lit Element, GraphQL, microservicios), certificando la arquitectura con Seguridad Bancaria y habilitando la validación del medio de seguridad para las áreas de calidad (2024).
+- Coordiné como Agile Facilitator con equipos holding corporativos la resolución de incidencias de severidad alta en flujos monetarios core; como equipo resolvimos el 40 % y automatizamos pruebas de extremo a extremo (e2e) en 12 funcionalidades principales (Lit Element, Polymer, Jest) (2023–2024).
+- Integré el 100 % de los criterios de accesibilidad propuestos (WCAG) en los flujos de contratación y renovación de préstamos, resolviendo limitaciones de infraestructura; fue la primera funcionalidad de la app en incluirlos.
+- Rediseñé los flujos de contratación y renovación de préstamos para hacerlos escalables; pasaron a producción con baja deuda técnica e identifiqué vinculaciones cross con ventas digitales.
+- Facilité entregas ágiles con crashing y fast tracking en el rediseño integral de la app (nueva imagen: interfaces, colores e ilustraciones), asegurando la integración temprana del 40 % de los bloques de funcionalidades principales. ⚠️ (dato de tus CVs anteriores; el portafolio agrega 62 % de afiliación y 27 % de pagos rápidos: confirmar antes de usar)
 
-**Ingeniero de software para web** | Entelgy | Lima | 06/2022 – 09/2023 ⚠️ (fechas superpuestas con Globant)
-- Optimicé la configuración de entornos de trabajo nativos y web (Bash-it, GitHub, Angular): -35 % de tiempo operativo en los aplicativos optimizados, con todos los criterios de aceptación cumplidos. (2023) ⚠️ (confirmar si fue en Entelgy o en CORE)
+**Programador Frontend** | Entelgy | Lima | 06/2022 – 08/2023
+- Reduje en 35 % los tiempos operativos de los equipos de ingeniería diseñando y desplegando scripts de automatización en Bash para la configuración de entornos nativos y web (GitHub, Angular), con todos los criterios de aceptación cumplidos.
 
-**Desarrollador de IU web** | Globant | Lima | 11/2021 – 09/2022 ⚠️ (fechas superpuestas con Entelgy)
-- Implementé versionamiento y gitflow en el 80 % de los repositorios principales de StarMeUp, ordenando los marcos de trabajo, la revisión de PR y el control de cambios (JavaScript, GitHub). (2022)
+**Desarrollador Frontend** | CORE – Comunicación Responsable (servicios profesionales) | Lima | 04/2022 – 08/2022
+- Lideré el frontend de la migración total del portal SIB de Buenaventura a nuevas tecnologías (React, PHP, HTML5), con refactorización de la imagen; entregué el 100 % del valor pactado, con redireccionamiento optimizado y mejor rendimiento web.
 
-**[PENDIENTE: cargo] | CORE (consultora, recibo por honorarios) | Lima | [PENDIENTE: mm/aaaa – mm/aaaa]**
-> ⚠️ Confirmar qué proyectos se hicieron desde CORE. Candidatos (por ubicar entre CORE y Entelgy):
-- Lideré el frontend del rediseño del SIB y de las páginas principales del sitio web de Buenaventura (React, PHP, HTML5): entregué el 100 % del valor solicitado, con redireccionamiento optimizado y mejor rendimiento web. (2022)
-- Participé en la resolución, junto al equipo, del 40 % de las incidencias críticas en flujos monetarios core de una app bancaria, coordinando con equipos holding y transversales, y automaticé pruebas e2e en 12 features principales (Lit Element, Polymer, Jest). (2023)
-- Facilité como Agile Facilitator la mejora del lector QR web de una app bancaria, que tenía lentitud de escaneo y redirección: integración al 100 % con estándares de calidad y eliminación de la deuda técnica en el corto plazo (Lit Element, Swift, Scrum). (2023)
+**Web UI Developer** | Globant | Lima | 12/2021 – 03/2022
+- Implementé políticas de versionamiento y gitflow en el 80 % de los repositorios principales de StarMeUp, ordenando la revisión de pull requests (PR) y el control de cambios (JavaScript, GitHub).
 
 **EDUCACIÓN**
-- Programa Frontend Developer | CIBERTEC | 2022
+- Programa Internacional en Gerencia de Proyectos (100 horas; 98 PDU reconocidas por el PMI) | BSG Institute | 07/2024 – 02/2026
+- Bootcamp de Desarrollo Web Fullstack (450 horas) | Silabuz, con el Programa Nacional para la Empleabilidad, PNUD y OIT | 11/2021 – 03/2022
 
 **CERTIFICACIONES Y CURSOS**
-- Programa Internacional en Gerencia de Proyectos – BSG Institute – 2026
-- Product Owner (SCPO) – EIGP, Escuela Internacional de Gestión de Proyectos – 2023
-- Business Intelligence y Transformación Digital – ADR Formación – 2022
-- Fundamentos de Prevención de Riesgos Digitales – ADR Formación – 2022
-- Scrum Fundamentals Certified (SFC™) – SCRUMstudy – 2022
-- Desarrollador Fullstack – Silabuz – 2022
-- Internet de las cosas (IoT) – Cisco Networking Academy – 2021
+- Scrum Certified Product Owner (SCPO) – EIGP, Escuela Internacional de Gestión de Proyectos – 06/2023 (32 PDU)
+- Scrum Fundamentals Certified (SFC) – SCRUMstudy – 06/2022
+- Business Intelligence y Transformación Digital – ADR Formación – 12/2022 (35 horas)
+- Ciberseguridad para Usuarios: Protección y Prevención – ADR Formación – 11/2022 (30 horas)
+- Java 11 Front-End Developer – CIBERTEC – 08/2022 (64 horas)
+- Introducción a IoT – Cisco Networking Academy – 10/2020
 
 **HABILIDADES**
-- Gestión: Scrum, Kanban, SDLC, gestión de riesgos y dependencias, release management, historias de usuario, priorización de proyectos, coordinación con negocio y equipos transversales, requerimientos regulatorios (SBS), accesibilidad (WCAG).
+- Gestión: Scrum, Kanban, SDLC, gestión de riesgos y dependencias, control de alcance, estimación, fast tracking y crashing, release management, historias de usuario, coordinación con negocio y service owners, cumplimiento regulatorio (SBS), accesibilidad (WCAG).
 - IA y automatización: sistemas de agentes de IA, automatización de procesos, integraciones y automatización de datos, bots de atención por WhatsApp.
-- Herramientas de gestión: Jira, Microsoft Project, Figma, Looker, Slack, NotebookLM.
-- Técnicas: JavaScript, React, NestJS, Node.js, Lit Element, Polymer, Angular, GraphQL, Swift, Kotlin, GitHub y gitflow, Jenkins, pruebas unitarias y e2e (Jest, Cypress).
+- Herramientas: Jira, Microsoft Project, Figma, Looker, Slack, NotebookLM, Jenkins, GitHub.
+- Técnicas: JavaScript, React, Angular, Lit Element, Polymer, NestJS, Node.js, GraphQL, microservicios, cloud (Azure, AWS), Bash, pruebas unitarias y e2e (Jest, Cypress).
 
 **IDIOMAS**
 - Español – Nativo
-- Inglés – [PENDIENTE: nivel]
+- Inglés – Intermedio (B1)
+- Italiano – Básico (A1) (según CV anterior)
 
 ---
 ### Banco de logros (todos, aunque no entren en una versión)
-| Logro | Experiencia | Competencia / keyword | ¿Cuantificado? |
-|---|---|---|---|
-| Gestión de soluciones de IA y sistemas NestJS para una gran empresa de comercio exterior (cliente no nombrado) | Amaris · 2026 · Scrum Master / gestor de proyecto | Scrum, gestión de proyectos, IA, NestJS, comercio exterior | ❌ (opcional: equipo, sprints, entregas) |
-| Automatización de reportes, inventario, atención por WhatsApp y pedidos para pymes: horas ahorradas, menos errores, menor tiempo de respuesta, estadísticas | Independiente · 2026 | Automatización, integraciones, datos, IA aplicada | ❌ (opcional: horas, errores, tiempos) |
-| Sistema de agentes de IA con flujo de planificación y revisión antes de ejecutar | Independiente · 2026 | Agentes de IA, diseño de procesos, gobierno de la IA | ❌ |
-| App móvil de finanzas personales | Independiente · 2026 | Desarrollo móvil, producto | ❌ |
-| Despliegue en producción del nuevo motor de documentos y EECC para cuentas; 98 servicios asociados; deuda técnica eliminada; riesgos de alcance y dependencias regulatorias gestionados | BBVA · 2025 · IT PM | Gestión de proyectos, gestión de riesgos, dependencias, regulatorio, Big Data, COBOL, microservicios (stack del proyecto) | ✅ 98 servicios |
-| Chatbot GLOMO: tiempo de inicio de 7 a 4 s (−43 %); −2 s en el procesamiento de consultas | BBVA · 2025 · Tech Lead Manager | Liderazgo técnico, rendimiento, cloud (Azure, AWS), IA conversacional | ✅ |
-| Rediseño de EECC de tarjetas por requerimiento regulatorio inamovible de la SBS; nueva versión del motor de documentos | BBVA · 2025 · IT PM | Cumplimiento regulatorio, gestión de plazos, Lit Element, Swift | ❌ |
-| Release management de la app: con el equipo, 40 % de bugs críticos resueltos; calificación +0,2 en Play Store y +0,4 en App Store | BBVA · 2024 · Release Manager | Release management, Kanban, Jenkins, priorización, gestión de incidencias | ✅ (40 % = resultado del equipo) |
-| Primera feature de la app con 100 % de los criterios de accesibilidad propuestos (flujo de solicitudes) | BBVA · 2024 · Accessibility Analyst | Accesibilidad, WCAG, WAVE, calidad | ✅ 100 % |
-| Generador de tokens QR para OTP desplegado al 100 %; validación de seguridad en preproducción | BBVA · 2024 · Tech Lead | Seguridad, liderazgo técnico, GraphQL, microservicios | ✅ 100 % |
-| Flujos de contratación y renovación de préstamos escalables, en producción con baja deuda técnica; vinculaciones cross con ventas digitales | BBVA · 2024 · Software Solutions Analyst | Análisis de soluciones, escalabilidad, pruebas e2e, Scrum | ❌ |
-| Nueva imagen de la app: 40 % de features principales, 62 % de afiliación, 27 % de pagos rápidos | BBVA · 2024 · Software Developer | Frontend, design system, Jira, Scrum | ⚠️ Sin confirmar qué mide el % |
-| −35 % de tiempo operativo en la configuración de entornos nativos y web | Entelgy · 2023 | Optimización de procesos, automatización, Angular, Bash | ✅ |
-| Con el equipo, 40 % de incidencias críticas resueltas en flujos monetarios core; e2e automatizadas en 12 features | ⚠️ CORE o Entelgy · 2023 · Reliability | Reliability, gestión de incidencias, pruebas automatizadas, Jest | ✅ (resultado del equipo) |
-| Lector QR web: integración al 100 % y deuda técnica eliminada | ⚠️ CORE o Entelgy · 2023 · Agile Facilitator | Facilitación ágil, Scrum, calidad, Swift | ✅ 100 % |
-| Versionamiento y gitflow en el 80 % de los repositorios principales de StarMeUp | Globant · 2022 · Web UI Developer | Control de versiones, gitflow, gestión del cambio | ✅ 80 % |
-| Rediseño del SIB y del sitio web de Buenaventura: 100 % del valor entregado, mejor rendimiento | ⚠️ CORE (probable) · 2022 · Frontend Lead | Liderazgo frontend, React, PHP, rendimiento web | ✅ 100 % |
+| Logro | Experiencia | Competencia / keyword | ¿Cuantificado? | Fuente |
+|---|---|---|---|---|
+| Soluciones de IA y sistemas NestJS para una gran empresa de comercio exterior (cliente no nombrado) | Amaris · 2026 | Scrum, gestión de proyectos, IA, NestJS | ❌ | Persona |
+| Automatización de reportes, inventario, WhatsApp y pedidos para pymes | Independiente · 2026 | Automatización, integraciones, datos | ❌ | Persona |
+| Sistema de agentes de IA con planificación y revisión previa | Independiente · 2026 | Agentes de IA, diseño de procesos | ❌ | Persona |
+| App móvil de finanzas personales | Independiente · 2026 | Desarrollo móvil | ❌ | Persona |
+| Cumplimiento SBS: nuevos motores de documentos y EECC en producción dentro del plazo legal (fast tracking) | BBVA · 2025 · IT PM | Cumplimiento regulatorio, gestión de plazos | ✅ plazo legal cumplido | CV anterior + portafolio |
+| Integración de la capa frontal con 98 servicios de backend, Big Data y hosts; riesgos entre proyectos paralelos mitigados; sin deuda técnica | BBVA · 2025 · IT PM | Gestión de riesgos, dependencias, integración | ✅ 98 servicios | CV anterior + portafolio |
+| Células ágiles: estimación, restricciones y control de alcance con service owners y cliente | BBVA · 2025 · IT PM | Liderazgo de equipos, alcance, stakeholders | ❌ (¿tamaño de las células?) | CV anterior |
+| Release management: con el equipo, 40 % de bugs críticos; +0,2 Play Store, +0,4 App Store | BBVA · 2024–2025 · Release Manager | Release management, Kanban, Jenkins | ✅ (equipo) | Portafolio + CV + persona |
+| Chatbot GLOMO: inicio de 7 a 4 s (-43 %); -2 s en consultas | BBVA · 2024–2025 · Tech Lead Manager | Liderazgo técnico, rendimiento, cloud | ✅ | Portafolio + CV |
+| Simuladores de tokenización OTP certificados con Seguridad Bancaria | BBVA · 2024–2025 · Tech Lead | Seguridad, arquitectura | ✅ 100 % desplegado | Portafolio + CV |
+| Con el equipo, 40 % de incidencias de severidad alta en flujos monetarios core; e2e en 12 funcionalidades | BBVA · 2023–2024 · Agile Facilitator | Reliability, coordinación holding, pruebas | ✅ (equipo) | Portafolio + CV + persona |
+| 100 % de estándares WCAG en préstamos; primera funcionalidad en incluirlos | BBVA · 2023–2024 | Accesibilidad, calidad | ✅ | Portafolio + CV |
+| Préstamos escalables en producción con baja deuda técnica; vinculaciones cross | BBVA · 2023–2024 | Análisis de soluciones | ❌ | Portafolio |
+| Rediseño integral de la app: integración temprana del 40 % de los bloques principales (crashing, fast tracking) | BBVA · 2023–2024 | Facilitación ágil, gestión de cronograma | ⚠️ confirmar | CV anterior (40 %); portafolio (40 / 62 / 27 %) |
+| -35 % de tiempos operativos con scripts Bash para configurar entornos | Entelgy · 2022–2023 | Automatización, eficiencia | ✅ | Portafolio + CV |
+| Lector QR web: integración al 100 % y deuda técnica eliminada | ⚠️ Entelgy o BBVA · 2023 | Facilitación ágil, calidad | ✅ 100 % | Portafolio |
+| Migración total del portal SIB de Buenaventura a nuevas tecnologías: 100 % del valor pactado, mejor rendimiento y SEO | CORE · 2022 | Liderazgo frontend, modernización legacy | ✅ 100 % | Persona + CV + portafolio |
+| Gitflow en el 80 % de los repositorios principales de StarMeUp | Globant · 2021–2022 | Control de versiones, gestión del cambio | ✅ 80 % | Portafolio + CV |
 
-### Preguntas pendientes (para pasar a v1.2 / v2.0)
-1. **CORE:** cargo, fechas (mm/aaaa) y qué proyectos hiciste desde allí (¿Buenaventura? ¿los de la app bancaria de 2023?). Al agregarlo como experiencia, el maestro pasa a v2.0.
-2. **Fechas reales de Globant y Entelgy:** en LinkedIn se superponen de 06/2022 a 09/2022.
-3. **Inglés:** nivel (básico, intermedio o avanzado).
-4. **Nuevo posicionamiento de la app (40 % / 62 % / 27 %):** ¿es lo que tú implementaste del total, el avance del proyecto o el resultado del equipo?
-5. **Opcional, para reforzar:** cifras de Amaris (equipo, sprints) y de la consultoría (n.° de clientes, horas ahorradas).
+### Preguntas pendientes
+1. **Rediseño de la app:** ¿confirmas la "integración temprana del 40 % de los bloques de funcionalidades principales" que escribiste en tus CVs anteriores? Los 62 % y 27 % solo están en el portafolio.
+2. **Lector QR (2023):** ¿fue en Entelgy o en BBVA?
+3. **Opcional:** tamaño de las células que lideraste en BBVA y de tu equipo en Amaris; cifras de la consultoría.
