@@ -1,5 +1,5 @@
 <!--
-Versión: v2.5 · Fecha: 2026-12-14 · Fuentes: linkedin/perfil-referencia.md + documentos de la persona (certificados de trabajo, diplomas y CVs anteriores, revisados el 2026-12-12) + último CV de la persona (2026, compartido el 2026-12-14)
+Versión: v2.6 · Fecha: 2026-12-14 · Fuentes: linkedin/perfil-referencia.md + documentos de la persona (certificados de trabajo, diplomas y CVs anteriores, revisados el 2026-12-12) + último CV de la persona (2026, compartido el 2026-12-14)
 El CV maestro reúne TODA la experiencia y TODOS los logros (puede ser largo).
 Las versiones por cargo y por postulación se recortan desde aquí.
 Las marcas ⚠️ y [PENDIENTE] son datos por confirmar con la persona: NO se copian a una versión para enviar hasta resolverlos.
@@ -14,6 +14,8 @@ lanzamientos con Artifactory y validación beta, chatbots con Claude API, agente
 Las cifras de ese CV sin respaldo en documentos quedan fuera por decisión de la persona: ver "Datos del último CV no usados" al final.
 Cambios desde v2.4 (MENOR): resultado de Amaris confirmado por la persona: digitalización y automatización de un proceso manual de comercio exterior,
 más de 300 horas-hombre reducidas y automatizadas, control con líneas de negocio del grupo y de los datos de operaciones de transporte.
+Cambios desde v2.5 (MENOR): confirmado por la persona: en Amaris se trabajó bajo Spec Driven Development y se crearon modelos integrales de IA propios;
+en Entelgy dirigió la migración técnica del lector QR de web a nativo, autogestionando su frente y conduciendo los procesos. Los PDU no van en el CV (decisión de la persona).
 Regla de cargos: se usa el cargo del certificado de trabajo (verificable por un reclutador). Los roles por proyecto van dentro de los logros.
 -->
 
@@ -31,6 +33,7 @@ Scrum Master con background técnico y formación en gestión de proyectos. Desd
 Consultora tecnológica internacional. Cliente: gran empresa peruana de importación y exportación (comercio exterior).
 - Gestiono como Scrum Master y gestor de proyecto a un equipo de 9 personas en el desarrollo de soluciones de inteligencia artificial y sistemas basados en NestJS para el cliente, con historias de usuario, dirección técnica y coaching ágil del equipo.
 - Trabajé como Scrum Master de una célula ágil de 9 integrantes en la digitalización y automatización de un proceso de trabajo manual del sector de comercio exterior; con el equipo redujimos y automatizamos más de 300 horas-hombre en todo el proyecto (confirmado por la persona, 2026-12-14).
+- Trabajamos bajo Spec Driven Development y creamos modelos integrales de inteligencia artificial propios (confirmado por la persona, 2026-12-14).
 - Coordiné el seguimiento y control con distintas líneas de negocio del grupo y llevé el control de los datos de las operaciones de transporte.
 - [PENDIENTE (opcional): duración de los sprints]
 
@@ -59,7 +62,7 @@ Banca digital (app móvil y web).
 - Facilité entregas ágiles con crashing y fast tracking en el rediseño integral de la app (nueva imagen: interfaces, colores e ilustraciones), asegurando la integración temprana con la nueva imagen del 40 % de los bloques de funcionalidades principales, el 62 % de los flujos de afiliación (cuentas, Plin, tarjetas) y el 27 % de los atajos de pagos rápidos (pagos Plin y transferencias) (2023–2024).
 
 **Programador Frontend** | Entelgy | Lima | 06/2022 – 08/2023
-- Facilité como Agile Facilitator la corrección del lector QR web del aplicativo bancario (lentitud de escaneo y de redirección): integración al 100 % con los estándares de calidad y deuda técnica eliminada en el corto plazo (Lit Element, Swift, Scrum).
+- Dirigí la migración técnica del lector QR del aplicativo bancario de web a nativo para resolver la lentitud de escaneo y de redirección, autogestionando mi frente de trabajo y conduciendo los procesos con Scrum: integración al 100 % con los estándares de calidad y deuda técnica eliminada en el corto plazo (Lit Element, Swift). Fui desarrollador; la dirección fue de mi frente, no de un equipo a cargo (confirmado por la persona, 2026-12-14).
 - Reduje en 35 % los tiempos operativos de los equipos de ingeniería diseñando y desplegando scripts de automatización en Bash para la configuración de entornos nativos y web (GitHub, Angular), con todos los criterios de aceptación cumplidos.
 
 **Desarrollador Frontend** | CORE – Comunicación Responsable (servicios profesionales) | Lima | 04/2022 – 08/2022
