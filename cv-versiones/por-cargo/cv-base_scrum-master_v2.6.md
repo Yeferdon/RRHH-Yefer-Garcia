@@ -6,6 +6,7 @@ autogestionada de la migración del lector QR de web a nativo; sin PDU en el CV,
 Reglas de estilo de la persona: verbo en pasado + contexto + resultado; sin paréntesis; sin "background técnico" ni "gestión de proyectos" como etiqueta.
 Las 300 horas-hombre corresponden a todo el proyecto.
 🔒 Cliente de Amaris: no se nombra. Datos reales: ../datos-contacto.local.md. PDF y Word: CV_Yefer_Garcia_Scrum_Master (local).
+Ajuste del 2026-12-14 sin cambio de versión: consultoría con flujos y webhooks en n8n y bases de datos propias, confirmado por la persona.
 -->
 
 **{{NOMBRE}}**
@@ -21,7 +22,7 @@ Scrum Master y Agile Facilitator que acompaña equipos ágiles desde 2023 en BBV
 - Backlog y Product Owner: refinamiento · priorización · historias de usuario · criterios de aceptación · épicas · stakeholders y líneas de negocio
 - Negocio: banca digital · cumplimiento regulatorio SBS · pagos QR · comercio exterior y transporte · automatización de procesos · transformación digital
 - Herramientas: Jira · Confluence · Miro · Notion · Azure DevOps · Microsoft Project · Slack
-- Tecnología: JavaScript · TypeScript · React · Next.js · Node.js · NestJS · LitElement · GraphQL · Jenkins · GitHub · Bitbucket · agentes de IA
+- Tecnología: JavaScript · TypeScript · React · Next.js · Node.js · NestJS · LitElement · GraphQL · Jenkins · GitHub · Bitbucket · n8n · webhooks · agentes de IA
 
 **EXPERIENCIA PROFESIONAL**
 
@@ -33,7 +34,7 @@ Scrum Master y Agile Facilitator que acompaña equipos ágiles desde 2023 en BBV
 
 **Consultor de IA y automatización** | Profesional independiente | 02/2026 – 09/2026
 *Pymes y sector gastronómico · Lima, remoto*
-- Diseñé chatbots de atención para restaurantes y otras pymes integrando Claude API y Node.js, y automaticé reportes, inventario, atención por WhatsApp y pedidos, con menos errores y respuestas más rápidas.
+- Diseñé chatbots de atención para restaurantes y otras pymes integrando Claude API y Node.js, y automaticé reportes, inventario, atención por WhatsApp y pedidos con flujos y webhooks en n8n conectados a bases de datos propias, con menos errores y respuestas más rápidas.
 - Construí agentes de IA con orquestación de prompts y conexión a APIs externas, con planificación y revisión previa a cada ejecución y validación ágil con usuarios reales.
 
 **Software Solutions Development Analyst** | BBVA en Perú | 09/2023 – 01/2026

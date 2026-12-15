@@ -39,7 +39,7 @@ Consultora tecnológica internacional. Cliente: gran empresa peruana de importac
 
 **Consultor de IA y automatización** | Profesional independiente | Lima (remoto) | 02/2026 – 09/2026
 Soluciones de inteligencia artificial y automatización para pequeñas y medianas empresas.
-- Automaticé procesos operativos de pymes (reportes, inventario, atención al cliente por WhatsApp y organización de pedidos) con integraciones y automatización de datos, logrando ahorro de horas, menos errores, menor tiempo de respuesta y estadísticas de cada proceso.
+- Automaticé procesos operativos de pymes (reportes, inventario, atención al cliente por WhatsApp y organización de pedidos) con flujos y webhooks en n8n, bases de datos propias e integraciones (n8n y bases de datos confirmados por la persona, 2026-12-14), logrando ahorro de horas, menos errores, menor tiempo de respuesta y estadísticas de cada proceso.
 - Diseñé un sistema de agentes de IA que organiza el trabajo de un equipo con un flujo de planificación y revisión antes de ejecutar cada tarea.
 - Diseñé chatbots de atención para restaurantes y otras pymes con Claude API y Node.js, y construí agentes de IA con orquestación de prompts y conexión a APIs externas, con iteraciones ágiles validadas con usuarios.
 - Construí una app móvil de finanzas personales.
@@ -85,7 +85,7 @@ Banca digital (app móvil y web).
 
 **HABILIDADES**
 - Gestión: Scrum, Kanban, SDLC, gestión de riesgos y dependencias, control de alcance, estimación, fast tracking y crashing, release management, historias de usuario, coordinación con negocio y service owners, cumplimiento regulatorio (SBS), accesibilidad (WCAG).
-- IA y automatización: sistemas de agentes de IA, automatización de procesos, integraciones y automatización de datos, bots de atención por WhatsApp.
+- IA y automatización: sistemas de agentes de IA, automatización de procesos, flujos y webhooks con n8n, bases de datos propias, integraciones y automatización de datos, bots de atención por WhatsApp.
 - Herramientas: Jira, Confluence, Miro, Notion, Azure DevOps, Microsoft Project, Figma, Looker, Slack, NotebookLM, Jenkins, Artifactory, GitHub, Bitbucket.
 - Técnicas: JavaScript, TypeScript, React, Next.js, Angular, Lit Element, Polymer, NestJS, Node.js, GraphQL, microservicios, cloud (Azure, AWS), Bash, pruebas unitarias y e2e (Jest, Cypress).
 
