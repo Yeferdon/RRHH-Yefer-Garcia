@@ -1,5 +1,5 @@
 <!--
-Versión: v2.6 · Fecha: 2026-12-14 · Fuentes: linkedin/perfil-referencia.md + documentos de la persona (certificados de trabajo, diplomas y CVs anteriores, revisados el 2026-12-12) + último CV de la persona (2026, compartido el 2026-12-14)
+Versión: v2.7 · Fecha: 2026-12-14 · Fuentes: linkedin/perfil-referencia.md + documentos de la persona (certificados de trabajo, diplomas y CVs anteriores, revisados el 2026-12-12) + último CV de la persona (2026, compartido el 2026-12-14)
 El CV maestro reúne TODA la experiencia y TODOS los logros (puede ser largo).
 Las versiones por cargo y por postulación se recortan desde aquí.
 Las marcas ⚠️ y [PENDIENTE] son datos por confirmar con la persona: NO se copian a una versión para enviar hasta resolverlos.
@@ -16,6 +16,7 @@ Cambios desde v2.4 (MENOR): resultado de Amaris confirmado por la persona: digit
 más de 300 horas-hombre reducidas y automatizadas, control con líneas de negocio del grupo y de los datos de operaciones de transporte.
 Cambios desde v2.5 (MENOR): confirmado por la persona: en Amaris se trabajó bajo Spec Driven Development y se crearon modelos integrales de IA propios;
 en Entelgy dirigió la migración técnica del lector QR de web a nativo, autogestionando su frente y conduciendo los procesos. Los PDU no van en el CV (decisión de la persona).
+Cambios desde v2.6 (MENOR): en CORE, trabajo en el desarrollo SEO de la plataforma (confirmado por la persona). En la consultoría, n8n, webhooks y bases de datos propias.
 Regla de cargos: se usa el cargo del certificado de trabajo (verificable por un reclutador). Los roles por proyecto van dentro de los logros.
 -->
 
@@ -66,7 +67,7 @@ Banca digital (app móvil y web).
 - Reduje en 35 % los tiempos operativos de los equipos de ingeniería diseñando y desplegando scripts de automatización en Bash para la configuración de entornos nativos y web (GitHub, Angular), con todos los criterios de aceptación cumplidos.
 
 **Desarrollador Frontend** | CORE – Comunicación Responsable (servicios profesionales) | Lima | 04/2022 – 08/2022
-- Lideré el frontend de la migración total del portal SIB de Buenaventura a nuevas tecnologías (React, PHP, HTML5), con refactorización de la imagen; entregué el 100 % del valor pactado, con redireccionamiento optimizado y mejor rendimiento web.
+- Lideré el frontend de la migración total del portal SIB de Buenaventura a nuevas tecnologías (React, PHP, HTML5), con refactorización de la imagen; trabajé en el desarrollo SEO de la plataforma (confirmado por la persona, 2026-12-14); entregué el 100 % del valor pactado, con redireccionamiento optimizado y mejor rendimiento web.
 
 **Web UI Developer** | Globant | Lima | 12/2021 – 03/2022
 - Implementé políticas de versionamiento y gitflow en el 80 % de los repositorios principales de StarMeUp, ordenando la revisión de pull requests (PR) y el control de cambios (JavaScript, GitHub).

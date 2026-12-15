@@ -30,8 +30,10 @@
 | v2.4 | 2026-12-14 | Base por cargo | Scrum Master (principal) | `archivo/cv-base_scrum-master_v2.4_retirado-2026-12-14.md` | 85 (Elena, orientativo, Scrum Master Semi Senior) | MENOR: mejora del último CV de la persona con Amaris como trabajo actual; estructura de 2 páginas con competencias clave |
 | v2.5 | 2026-12-14 | Maestro | Scrum Master | `archivo/cv-maestro_v2.5_retirado-2026-12-14.md` | — | MENOR: resultado de Amaris, más de 300 horas-hombre reducidas y automatizadas |
 | v2.5 | 2026-12-14 | Base por cargo | Scrum Master (principal) | `archivo/cv-base_scrum-master_v2.5_retirado-2026-12-14.md` | — (no recalculado) | MENOR: estilo de redacción de la persona, sin paréntesis ni etiquetas de background técnico o gestión de proyectos; palabras clave y ganchos de Elena |
-| v2.6 | 2026-12-14 | Maestro | Scrum Master | `maestro/cv-maestro.md` | — | MENOR: Spec Driven Development y modelos de IA propios en Amaris; migración del lector QR de web a nativo en Entelgy |
-| v2.6 | 2026-12-14 | Base por cargo | Scrum Master (principal) | `por-cargo/cv-base_scrum-master_v2.6.md` | — (no recalculado) | MENOR: Amaris y Entelgy actualizados; sin PDU. Base del CV principal en Word y PDF (local: `CV_Yefer_Garcia_Scrum_Master`) |
+| v2.6 | 2026-12-14 | Maestro | Scrum Master | `archivo/cv-maestro_v2.6_retirado-2026-12-14.md` | — | MENOR: Spec Driven Development y modelos de IA propios en Amaris; migración del lector QR de web a nativo en Entelgy |
+| v2.6 | 2026-12-14 | Base por cargo | Scrum Master (principal) | `archivo/cv-base_scrum-master_v2.6_retirado-2026-12-14.md` | — (no recalculado) | MENOR: Amaris y Entelgy actualizados; sin PDU |
+| v2.7 | 2026-12-14 | Maestro | Scrum Master | `maestro/cv-maestro.md` | — | MENOR: SEO en CORE; n8n, webhooks y bases de datos en la consultoría |
+| v2.7 | 2026-12-14 | Base por cargo | Scrum Master (principal) | `por-cargo/cv-base_scrum-master_v2.7.md` | — (no recalculado) | MENOR: redacción naturalizada y revisión ortográfica y gramatical. Base del CV principal en Word y PDF (local: `CV_Yefer_Garcia_Scrum_Master`) |
 
 ## Postulaciones
 
