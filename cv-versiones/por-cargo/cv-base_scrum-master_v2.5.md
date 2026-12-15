@@ -1,0 +1,75 @@
+<!--
+Versión: v2.5 · Fecha: 2026-12-14 · Tipo: base por cargo · Cargo objetivo: Scrum Master (CV principal)
+Basado en: maestro/cv-maestro.md v2.5 y el estilo de redacción de los CV anteriores de la persona.
+Extensión: 2 páginas.
+Cambios desde v2.4 (MENOR):
+- Redacción en el estilo de la persona: verbo en pasado, contexto de negocio y resultado en una frase.
+- Sin paréntesis en el texto del CV.
+- Sin "background técnico" ni "gestión de proyectos" como titular o etiqueta: solo aparecen dentro del perfil.
+- Amaris con su resultado: más de 300 horas-hombre reducidas y automatizadas, con control de líneas de negocio y de datos de transporte.
+- Palabras clave y ganchos de lectura según Elena: cifra ancla en el perfil, marcas conocidas al inicio y especificidad.
+Por confirmar (opcional): periodo de las 300 horas-hombre.
+🔒 Cliente de Amaris: no se nombra. Datos reales: ../datos-contacto.local.md. PDF y Word: CV_Yefer_Garcia_Scrum_Master (local).
+-->
+
+**{{NOMBRE}}**
+Scrum Master | Agile Facilitator | Banca digital y comercio exterior
+{{UBICACION}} · {{TELEFONO}} · {{CORREO}} · {{LINKEDIN}} · portafolio en `../datos-contacto.local.md`
+
+**PERFIL PROFESIONAL**
+Scrum Master y Agile Facilitator que acompaña equipos ágiles desde 2023 en BBVA en Perú y Amaris Consulting. Al frente de una célula ágil de 9 integrantes, conduje la digitalización de un proceso manual de comercio exterior con el que el equipo redujo y automatizó más de 300 horas-hombre. En banca digital llevé a producción, dentro del plazo legal, los nuevos estados de cuenta exigidos por la SBS, integrados con 98 servicios de backend. Mi base en desarrollo de software me permite traducir entre negocio y tecnología, y mi formación en dirección de proyectos, con 98 PDU del PMI, respalda la planificación y el control del alcance. Certificado SCPO y SFC.
+
+**COMPETENCIAS CLAVE**
+- Facilitación ágil: Scrum · Kanban · Sprint Planning · Daily · Refinement · Sprint Review · Retrospective · coaching ágil · mejora continua
+- Equipos y entrega: gestión de impedimentos y dependencias · células multidisciplinarias · estimación · control del alcance · riesgos · fast tracking · crashing · release management
+- Backlog y Product Owner: refinamiento · priorización · historias de usuario · criterios de aceptación · épicas · stakeholders y líneas de negocio
+- Negocio: banca digital · cumplimiento regulatorio SBS · pagos QR · comercio exterior y transporte · automatización de procesos · transformación digital
+- Herramientas: Jira · Confluence · Miro · Notion · Azure DevOps · Microsoft Project · Slack
+- Tecnología: JavaScript · TypeScript · React · Next.js · Node.js · NestJS · LitElement · GraphQL · Jenkins · GitHub · Bitbucket · agentes de IA
+
+**EXPERIENCIA PROFESIONAL**
+
+**Scrum Master** | Amaris Consulting | 10/2026 – Actualidad
+*Sector comercio exterior · Lima, modalidad híbrida*
+- Conduje como Scrum Master a una célula ágil de 9 integrantes en la digitalización y automatización de un proceso de trabajo manual del sector de comercio exterior, con soluciones de inteligencia artificial y NestJS, historias de usuario y coaching ágil; con el equipo redujimos y automatizamos más de 300 horas-hombre.
+- Coordiné el seguimiento y control del proyecto con distintas líneas de negocio del grupo y llevé el control de los datos de las operaciones de transporte.
+
+**Consultor de IA y automatización** | Profesional independiente | 02/2026 – 09/2026
+*Pymes y sector gastronómico · Lima, remoto*
+- Diseñé chatbots de atención para restaurantes y otras pymes integrando Claude API y Node.js, y automaticé reportes, inventario, atención por WhatsApp y pedidos, con menos errores y respuestas más rápidas.
+- Construí agentes de IA con orquestación de prompts y conexión a APIs externas, con planificación y revisión previa a cada ejecución y validación ágil con usuarios reales.
+
+**Software Solutions Development Analyst** | BBVA en Perú | 09/2023 – 01/2026
+*Banca digital, app móvil y web · Lima, modalidad híbrida*
+- Facilité ceremonias Scrum como Planning, Daily, Refinement, Review y Retrospective para un squad multidisciplinario de Mobile, Frontend, Backend y QA, coordinando dependencias con los equipos de UX, Arquitectura Core y Business Analytics.
+- Aseguré el cumplimiento de un requerimiento regulatorio inamovible de la SBS liderando células ágiles de UX, desarrollo, QA, negocio y legal con fast tracking, estimación y control del alcance; los nuevos estados de cuenta salieron a producción dentro del plazo legal, integrados con 98 servicios de backend.
+- Acompañé al Product Owner en el refinamiento del backlog, la definición de criterios de aceptación y la descomposición de épicas de los flujos de pagos QR P2P y P2B, habilitando la interoperabilidad exigida por la regulación.
+- Coordiné como Release Manager los lanzamientos continuos de la app con Kanban, Jenkins y Artifactory, como nexo entre squads, QA y negocio en la validación beta; con el equipo resolvimos el 40 % de los bugs críticos y la calificación subió 0,2 en Play Store y 0,4 en App Store.
+- Facilité el rediseño integral de la app aplicando crashing y fast tracking, logrando la integración temprana del 40 % de los bloques principales, el 62 % de los flujos de afiliación de cuentas, Plin y tarjetas, y el 27 % de los atajos de pagos rápidos.
+- Lideré como Tech Lead Manager el evolutivo del chatbot GLOMO en la nube, superando bloqueos de infraestructura hasta bajar su tiempo de inicio de 7 a 4 segundos, y los simuladores de tokenización OTP certificados con Seguridad Bancaria.
+- Coordiné como Agile Facilitator con equipos holding corporativos la resolución de incidencias de severidad alta en flujos monetarios core; como equipo resolvimos el 40 % y automatizamos pruebas de extremo a extremo en 12 funcionalidades principales.
+
+**Programador Frontend** | Entelgy | 06/2022 – 08/2023
+*Cliente BBVA en Perú · Lima*
+- Facilité con Scrum la corrección del lector QR web de la app bancaria, lento al escanear y redirigir, logrando su integración total con los estándares de calidad y sin deuda técnica.
+- Reduje en 35 % los tiempos operativos de los equipos de ingeniería diseñando y desplegando scripts de automatización en Bash para la configuración de entornos nativos y web.
+
+**Desarrollador Frontend** | CORE – Comunicación Responsable | 04/2022 – 08/2022
+*Cliente Compañía de Minas Buenaventura · Lima*
+- Lideré el frontend de la migración total del portal corporativo SIB hacia React, PHP y HTML5, entregando el 100 % del valor pactado con redireccionamiento optimizado y mejor rendimiento web.
+
+**Web UI Developer** | Globant | 12/2021 – 03/2022
+*Producto StarMeUp · Lima*
+- Implementé políticas de versionamiento y Gitflow en el 80 % de los repositorios principales de StarMeUp, ordenando la revisión de pull requests y el control de cambios.
+
+**FORMACIÓN Y CERTIFICACIONES**
+- Programa Internacional en Gerencia de Proyectos, 98 PDU del PMI | BSG Institute | 2024 – 2026
+- Scrum Certified Product Owner – SCPO | EIGP, Escuela Internacional de Gestión de Proyectos | 2023
+- Scrum Fundamentals Certified – SFC | SCRUMstudy | 2022
+- Java 11 Front-End Developer | CIBERTEC | 2022
+- Business Intelligence y Transformación Digital | ADR Formación | 2022
+- Bootcamp de Desarrollo Web Fullstack de 450 horas | Silabuz, con PNUD y OIT | 2022
+
+**IDIOMAS**
+- Español: nativo
+- Inglés: intermedio B1

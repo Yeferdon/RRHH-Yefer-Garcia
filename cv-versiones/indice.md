@@ -26,8 +26,10 @@
 | v2.2 | 2026-12-12 | Base por cargo | IT Project Manager | `por-cargo/cv-base_it-project-manager_v2.2.md` | 80 (Elena, orientativo, sin oferta; no se recalculó) | MENOR: equipo de 9 en Amaris y composición de las células de BBVA |
 | v2.3 | 2026-12-14 | Maestro | Scrum Master | `archivo/cv-maestro_v2.3_retirado-2026-12-14.md` | — | MENOR: posicionamiento único como Scrum Master con background técnico y gestión de proyectos (titular y perfil) |
 | v2.3 | 2026-12-14 | Base por cargo | Scrum Master | `archivo/cv-base_scrum-master_v2.3_retirado-2026-12-14.md` | — (no recalculado) | MENOR: propuesta de Elena a partir de 9 vacantes reales; habilidades en agilidad, base técnica y gestión de proyectos; BBVA reordenado. Versión de 1 página (local: `CV_Yefer_Garcia_Scrum_Master_1-pagina`) |
-| v2.4 | 2026-12-14 | Maestro | Scrum Master | `maestro/cv-maestro.md` | — | MENOR: logros cualitativos y herramientas del último CV de la persona; registro de las cifras de ese CV que quedaron fuera por falta de respaldo |
-| v2.4 | 2026-12-14 | Base por cargo | Scrum Master (principal) | `por-cargo/cv-base_scrum-master_v2.4.md` | 85 (Elena, orientativo, Scrum Master Semi Senior) | MENOR: mejora del último CV de la persona con Amaris como trabajo actual; estructura de 2 páginas con competencias clave. Es la base del CV principal en Word y PDF (local: `CV_Yefer_Garcia_Scrum_Master`) |
+| v2.4 | 2026-12-14 | Maestro | Scrum Master | `archivo/cv-maestro_v2.4_retirado-2026-12-14.md` | — | MENOR: logros cualitativos y herramientas del último CV de la persona; registro de las cifras de ese CV que quedaron fuera por falta de respaldo |
+| v2.4 | 2026-12-14 | Base por cargo | Scrum Master (principal) | `archivo/cv-base_scrum-master_v2.4_retirado-2026-12-14.md` | 85 (Elena, orientativo, Scrum Master Semi Senior) | MENOR: mejora del último CV de la persona con Amaris como trabajo actual; estructura de 2 páginas con competencias clave |
+| v2.5 | 2026-12-14 | Maestro | Scrum Master | `maestro/cv-maestro.md` | — | MENOR: resultado de Amaris, más de 300 horas-hombre reducidas y automatizadas |
+| v2.5 | 2026-12-14 | Base por cargo | Scrum Master (principal) | `por-cargo/cv-base_scrum-master_v2.5.md` | — (no recalculado) | MENOR: estilo de redacción de la persona, sin paréntesis ni etiquetas de background técnico o gestión de proyectos; palabras clave y ganchos de Elena. Base del CV principal en Word y PDF (local: `CV_Yefer_Garcia_Scrum_Master`) |
 
 ## Postulaciones
 
@@ -43,3 +45,4 @@
 - 2026-12-12: los certificados de trabajo son la fuente de fechas y cargos; corrigieron Globant (12/2021–03/2022, no 11/2021–09/2022) y Entelgy (hasta 08/2023). Un CV anterior usaba un cargo más alto que el del certificado: se usa el del certificado.
 - 2026-12-14: enfoque solo en Scrum Master. En 9 vacantes de Lima, el mercado pide de 2 a 5 años como SM, PSM I o CSM y métricas ágiles. La versión de IT PM queda como plan B.
 - 2026-12-14: el último CV de la persona traía cifras sin respaldo (usuarios, plazos, disponibilidad, años como SM). Se mejoró su estructura y se agregó Amaris, pero solo con datos verificables; las cifras quedaron registradas en el maestro por si aparece un documento que las respalde.
+- 2026-12-14: la persona prefiere su propio estilo de redacción, con verbo en pasado, contexto de negocio y resultado en una frase. Pide no usar paréntesis y no poner etiquetas como "background técnico" o "gestión de proyectos" en el titular.

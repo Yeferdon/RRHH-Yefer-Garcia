@@ -1,5 +1,5 @@
 <!--
-Versión: v2.4 · Fecha: 2026-12-14 · Fuentes: linkedin/perfil-referencia.md + documentos de la persona (certificados de trabajo, diplomas y CVs anteriores, revisados el 2026-12-12) + último CV de la persona (2026, compartido el 2026-12-14)
+Versión: v2.5 · Fecha: 2026-12-14 · Fuentes: linkedin/perfil-referencia.md + documentos de la persona (certificados de trabajo, diplomas y CVs anteriores, revisados el 2026-12-12) + último CV de la persona (2026, compartido el 2026-12-14)
 El CV maestro reúne TODA la experiencia y TODOS los logros (puede ser largo).
 Las versiones por cargo y por postulación se recortan desde aquí.
 Las marcas ⚠️ y [PENDIENTE] son datos por confirmar con la persona: NO se copian a una versión para enviar hasta resolverlos.
@@ -12,6 +12,8 @@ Cambios desde v2.2 (MENOR): posicionamiento único como Scrum Master con backgro
 Cambios desde v2.3 (MENOR): se suman logros cualitativos del último CV de la persona (ceremonias Scrum del squad, acompañamiento al PO en pagos QR P2P y P2B,
 lanzamientos con Artifactory y validación beta, chatbots con Claude API, agentes de IA con orquestación de prompts) y herramientas (Confluence, Miro, Notion, Azure DevOps).
 Las cifras de ese CV sin respaldo en documentos quedan fuera por decisión de la persona: ver "Datos del último CV no usados" al final.
+Cambios desde v2.4 (MENOR): resultado de Amaris confirmado por la persona: digitalización y automatización de un proceso manual de comercio exterior,
+más de 300 horas-hombre reducidas y automatizadas, control con líneas de negocio del grupo y de los datos de operaciones de transporte.
 Regla de cargos: se usa el cargo del certificado de trabajo (verificable por un reclutador). Los roles por proyecto van dentro de los logros.
 -->
 
@@ -28,7 +30,9 @@ Scrum Master con background técnico y formación en gestión de proyectos. Desd
 **Gestor de proyecto y responsable de Scrum** | Amaris Consulting (Part of Mantu) | Lima (híbrido) | 10/2026 – Actualidad
 Consultora tecnológica internacional. Cliente: gran empresa peruana de importación y exportación (comercio exterior).
 - Gestiono como Scrum Master y gestor de proyecto a un equipo de 9 personas en el desarrollo de soluciones de inteligencia artificial y sistemas basados en NestJS para el cliente, con historias de usuario, dirección técnica y coaching ágil del equipo.
-- [PENDIENTE (opcional): duración de los sprints y un resultado medible]
+- Trabajé como Scrum Master de una célula ágil de 9 integrantes en la digitalización y automatización de un proceso de trabajo manual del sector de comercio exterior; con el equipo redujimos y automatizamos más de 300 horas-hombre (confirmado por la persona, 2026-12-14).
+- Coordiné el seguimiento y control con distintas líneas de negocio del grupo y llevé el control de los datos de las operaciones de transporte.
+- [PENDIENTE (opcional): periodo en que se lograron las 300 horas-hombre y duración de los sprints]
 
 **Consultor de IA y automatización** | Profesional independiente | Lima (remoto) | 02/2026 – 09/2026
 Soluciones de inteligencia artificial y automatización para pequeñas y medianas empresas.
@@ -92,6 +96,7 @@ Banca digital (app móvil y web).
 | Logro | Experiencia | Competencia / keyword | ¿Cuantificado? | Fuente |
 |---|---|---|---|---|
 | Soluciones de IA y sistemas NestJS para una gran empresa de comercio exterior (cliente no nombrado), con un equipo de 9 personas | Amaris · 2026 | Scrum, gestión de proyectos, IA, NestJS | ✅ 9 personas | Persona |
+| Digitalización y automatización de un proceso manual de comercio exterior: más de 300 horas-hombre reducidas y automatizadas; control con líneas de negocio y de datos de operaciones de transporte | Amaris · 2026 | Automatización de procesos, transformación digital, stakeholders | ✅ +300 horas-hombre | Persona |
 | Automatización de reportes, inventario, WhatsApp y pedidos para pymes | Independiente · 2026 | Automatización, integraciones, datos | ❌ | Persona |
 | Sistema de agentes de IA con planificación y revisión previa | Independiente · 2026 | Agentes de IA, diseño de procesos | ❌ | Persona |
 | App móvil de finanzas personales | Independiente · 2026 | Desarrollo móvil | ❌ | Persona |
@@ -115,7 +120,7 @@ Banca digital (app móvil y web).
 | Gitflow en el 80 % de los repositorios principales de StarMeUp | Globant · 2021–2022 | Control de versiones, gestión del cambio | ✅ 80 % | Portafolio + CV |
 
 ### Preguntas pendientes
-1. **Opcional:** duración de los sprints y un resultado medible en Amaris.
+1. **Opcional:** periodo en que se lograron las 300 horas-hombre en Amaris y duración de los sprints.
 - Consultoría independiente: la persona no tiene cifras (2026-12-12). El logro queda cualitativo; en entrevista, explicarlo con un ejemplo concreto de antes y después.
 
 ### Datos del último CV no usados
