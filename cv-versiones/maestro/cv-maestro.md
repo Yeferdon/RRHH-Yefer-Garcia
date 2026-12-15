@@ -30,9 +30,9 @@ Scrum Master con background técnico y formación en gestión de proyectos. Desd
 **Gestor de proyecto y responsable de Scrum** | Amaris Consulting (Part of Mantu) | Lima (híbrido) | 10/2026 – Actualidad
 Consultora tecnológica internacional. Cliente: gran empresa peruana de importación y exportación (comercio exterior).
 - Gestiono como Scrum Master y gestor de proyecto a un equipo de 9 personas en el desarrollo de soluciones de inteligencia artificial y sistemas basados en NestJS para el cliente, con historias de usuario, dirección técnica y coaching ágil del equipo.
-- Trabajé como Scrum Master de una célula ágil de 9 integrantes en la digitalización y automatización de un proceso de trabajo manual del sector de comercio exterior; con el equipo redujimos y automatizamos más de 300 horas-hombre (confirmado por la persona, 2026-12-14).
+- Trabajé como Scrum Master de una célula ágil de 9 integrantes en la digitalización y automatización de un proceso de trabajo manual del sector de comercio exterior; con el equipo redujimos y automatizamos más de 300 horas-hombre en todo el proyecto (confirmado por la persona, 2026-12-14).
 - Coordiné el seguimiento y control con distintas líneas de negocio del grupo y llevé el control de los datos de las operaciones de transporte.
-- [PENDIENTE (opcional): periodo en que se lograron las 300 horas-hombre y duración de los sprints]
+- [PENDIENTE (opcional): duración de los sprints]
 
 **Consultor de IA y automatización** | Profesional independiente | Lima (remoto) | 02/2026 – 09/2026
 Soluciones de inteligencia artificial y automatización para pequeñas y medianas empresas.
@@ -120,7 +120,7 @@ Banca digital (app móvil y web).
 | Gitflow en el 80 % de los repositorios principales de StarMeUp | Globant · 2021–2022 | Control de versiones, gestión del cambio | ✅ 80 % | Portafolio + CV |
 
 ### Preguntas pendientes
-1. **Opcional:** periodo en que se lograron las 300 horas-hombre en Amaris y duración de los sprints.
+1. **Opcional:** duración de los sprints en Amaris. Las 300 horas-hombre son del proyecto completo (confirmado el 2026-12-14).
 - Consultoría independiente: la persona no tiene cifras (2026-12-12). El logro queda cualitativo; en entrevista, explicarlo con un ejemplo concreto de antes y después.
 
 ### Datos del último CV no usados

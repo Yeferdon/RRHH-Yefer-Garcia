@@ -8,7 +8,7 @@ Cambios desde v2.4 (MENOR):
 - Sin "background técnico" ni "gestión de proyectos" como titular o etiqueta: solo aparecen dentro del perfil.
 - Amaris con su resultado: más de 300 horas-hombre reducidas y automatizadas, con control de líneas de negocio y de datos de transporte.
 - Palabras clave y ganchos de lectura según Elena: cifra ancla en el perfil, marcas conocidas al inicio y especificidad.
-Por confirmar (opcional): periodo de las 300 horas-hombre.
+Las 300 horas-hombre corresponden a todo el proyecto (confirmado por la persona).
 🔒 Cliente de Amaris: no se nombra. Datos reales: ../datos-contacto.local.md. PDF y Word: CV_Yefer_Garcia_Scrum_Master (local).
 -->
 
@@ -17,7 +17,7 @@ Scrum Master | Agile Facilitator | Banca digital y comercio exterior
 {{UBICACION}} · {{TELEFONO}} · {{CORREO}} · {{LINKEDIN}} · portafolio en `../datos-contacto.local.md`
 
 **PERFIL PROFESIONAL**
-Scrum Master y Agile Facilitator que acompaña equipos ágiles desde 2023 en BBVA en Perú y Amaris Consulting. Al frente de una célula ágil de 9 integrantes, conduje la digitalización de un proceso manual de comercio exterior con el que el equipo redujo y automatizó más de 300 horas-hombre. En banca digital llevé a producción, dentro del plazo legal, los nuevos estados de cuenta exigidos por la SBS, integrados con 98 servicios de backend. Mi base en desarrollo de software me permite traducir entre negocio y tecnología, y mi formación en dirección de proyectos, con 98 PDU del PMI, respalda la planificación y el control del alcance. Certificado SCPO y SFC.
+Scrum Master y Agile Facilitator que acompaña equipos ágiles desde 2023 en BBVA en Perú y Amaris Consulting. Al frente de una célula ágil de 9 integrantes, conduje la digitalización de un proceso manual de comercio exterior con el que el equipo redujo y automatizó más de 300 horas-hombre en todo el proyecto. En banca digital llevé a producción, dentro del plazo legal, los nuevos estados de cuenta exigidos por la SBS, integrados con 98 servicios de backend. Mi base en desarrollo de software me permite traducir entre negocio y tecnología, y mi formación en dirección de proyectos, con 98 PDU del PMI, respalda la planificación y el control del alcance. Certificado SCPO y SFC.
 
 **COMPETENCIAS CLAVE**
 - Facilitación ágil: Scrum · Kanban · Sprint Planning · Daily · Refinement · Sprint Review · Retrospective · coaching ágil · mejora continua
@@ -31,7 +31,7 @@ Scrum Master y Agile Facilitator que acompaña equipos ágiles desde 2023 en BBV
 
 **Scrum Master** | Amaris Consulting | 10/2026 – Actualidad
 *Sector comercio exterior · Lima, modalidad híbrida*
-- Conduje como Scrum Master a una célula ágil de 9 integrantes en la digitalización y automatización de un proceso de trabajo manual del sector de comercio exterior, con soluciones de inteligencia artificial y NestJS, historias de usuario y coaching ágil; con el equipo redujimos y automatizamos más de 300 horas-hombre.
+- Conduje como Scrum Master a una célula ágil de 9 integrantes en la digitalización y automatización de un proceso de trabajo manual del sector de comercio exterior, con soluciones de inteligencia artificial y NestJS, historias de usuario y coaching ágil; con el equipo redujimos y automatizamos más de 300 horas-hombre a lo largo del proyecto.
 - Coordiné el seguimiento y control del proyecto con distintas líneas de negocio del grupo y llevé el control de los datos de las operaciones de transporte.
 
 **Consultor de IA y automatización** | Profesional independiente | 02/2026 – 09/2026
