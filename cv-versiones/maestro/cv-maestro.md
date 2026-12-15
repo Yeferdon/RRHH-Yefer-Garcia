@@ -1,5 +1,5 @@
 <!--
-Versión: v2.2 · Fecha: 2026-12-12 · Fuentes: linkedin/perfil-referencia.md + documentos de la persona (certificados de trabajo, diplomas y CVs anteriores, revisados el 2026-12-12)
+Versión: v2.3 · Fecha: 2026-12-14 · Fuentes: linkedin/perfil-referencia.md + documentos de la persona (certificados de trabajo, diplomas y CVs anteriores, revisados el 2026-12-12)
 El CV maestro reúne TODA la experiencia y TODOS los logros (puede ser largo).
 Las versiones por cargo y por postulación se recortan desde aquí.
 Las marcas ⚠️ y [PENDIENTE] son datos por confirmar con la persona: NO se copian a una versión para enviar hasta resolverlos.
@@ -8,16 +8,17 @@ Cambios desde v1.1 (MAYOR): se agrega CORE como experiencia; fechas y cargos seg
 fecha y horas según los diplomas; logros de BBVA ordenados por rol con los datos de los CVs anteriores; inglés intermedio (B1).
 Cambios desde v2.0 (MENOR): porcentajes del rediseño de la app explicados (afiliación y pagos rápidos) y lector QR asignado a Entelgy, ambos confirmados por la persona.
 Cambios desde v2.1 (MENOR): equipo de 9 personas en Amaris y composición de las células de BBVA (UX, desarrollo, QA, stakeholders y legal), confirmados por la persona.
+Cambios desde v2.2 (MENOR): posicionamiento único como Scrum Master con background técnico y gestión de proyectos (decisión de la persona, 2026-12-14): titular y perfil.
 Regla de cargos: se usa el cargo del certificado de trabajo (verificable por un reclutador). Los roles por proyecto van dentro de los logros.
 -->
 
 **{{NOMBRE}}**
 {{UBICACION}} · {{TELEFONO}} · {{CORREO}} · {{LINKEDIN}}
 
-**SCRUM MASTER | IT PROJECT MANAGER**
+**SCRUM MASTER | BACKGROUND TÉCNICO | GESTIÓN DE PROYECTOS**
 
 **PERFIL PROFESIONAL**
-Profesional de TI con 5 años en el desarrollo y la entrega de productos digitales para banca, tecnología y comercio exterior (BBVA en Perú, Globant, Entelgy, Amaris Consulting). Gestiono alcance, riesgos y dependencias en el ciclo de vida del software (SDLC) con Scrum y Kanban, en coordinación con negocio, service owners y equipos técnicos. En BBVA lideré el despliegue del nuevo motor de estados de cuenta exigido por la SBS dentro del plazo legal, integrando la capa frontal con 98 servicios de backend, y el evolutivo del chatbot de la app, cuyo tiempo de inicio bajó de 7 a 4 segundos. Hoy, gestor de proyecto y Scrum Master en proyectos de inteligencia artificial y automatización. Programa Internacional en Gerencia de Proyectos (BSG Institute, 98 PDU reconocidas por el PMI) y certificaciones en Scrum.
+Scrum Master con background técnico y formación en gestión de proyectos. Desde 2023 facilito equipos con Scrum y Kanban en banca digital y comercio exterior: Agile Facilitator y Release Manager en BBVA en Perú, células multidisciplinarias (UX, desarrollo, QA, negocio y legal) en proyectos regulatorios de la SBS y hoy Scrum Master de un equipo de 9 personas en un proyecto de IA (Amaris Consulting). En BBVA, los nuevos estados de cuenta exigidos por la SBS salieron a producción dentro del plazo legal, integrados con 98 servicios de backend, y con el equipo resolvimos el 40 % de los bugs críticos de la app. Base en desarrollo frontend (Globant, CORE, Entelgy). Certificaciones SFC y SCPO; Programa Internacional en Gerencia de Proyectos (BSG Institute, 98 PDU reconocidas por el PMI).
 
 **EXPERIENCIA LABORAL**
 

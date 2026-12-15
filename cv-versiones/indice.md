@@ -21,9 +21,11 @@
 | v2.1 | 2026-12-12 | Maestro | Scrum Master / IT Project Manager | `archivo/cv-maestro_v2.1_retirado-2026-12-12.md` | — | MENOR: rediseño de la app con sus 3 cifras explicadas (40 % bloques principales, 62 % flujos de afiliación, 27 % atajos de pagos rápidos); lector QR en Entelgy. Sin datos pendientes de confirmar |
 | v2.1 | 2026-12-12 | Base por cargo | Scrum Master | `archivo/cv-base_scrum-master_v2.1_retirado-2026-12-12.md` | 78 (Elena, orientativo, sin oferta; no se recalculó) | MENOR: logro del lector QR en Entelgy (facilitación ágil) |
 | v2.1 | 2026-12-12 | Base por cargo | IT Project Manager | `archivo/cv-base_it-project-manager_v2.1_retirado-2026-12-12.md` | 80 (Elena, orientativo, sin oferta; no se recalculó) | MENOR: logro del lector QR en Entelgy |
-| v2.2 | 2026-12-12 | Maestro | Scrum Master / IT Project Manager | `maestro/cv-maestro.md` | — | MENOR: equipo de 9 personas en Amaris; células de BBVA con UX, desarrollo, QA, stakeholders y legal. La consultoría queda sin cifras (la persona no las tiene) |
-| v2.2 | 2026-12-12 | Base por cargo | Scrum Master | `por-cargo/cv-base_scrum-master_v2.2.md` | 78 (Elena, orientativo, sin oferta; no se recalculó) | MENOR: equipo de 9 en Amaris y composición de las células de BBVA |
+| v2.2 | 2026-12-12 | Maestro | Scrum Master / IT Project Manager | `archivo/cv-maestro_v2.2_retirado-2026-12-14.md` | — | MENOR: equipo de 9 personas en Amaris; células de BBVA con UX, desarrollo, QA, stakeholders y legal. La consultoría queda sin cifras (la persona no las tiene) |
+| v2.2 | 2026-12-12 | Base por cargo | Scrum Master | `archivo/cv-base_scrum-master_v2.2_retirado-2026-12-14.md` | 78 (Elena, orientativo, sin oferta; no se recalculó) | MENOR: equipo de 9 en Amaris y composición de las células de BBVA |
 | v2.2 | 2026-12-12 | Base por cargo | IT Project Manager | `por-cargo/cv-base_it-project-manager_v2.2.md` | 80 (Elena, orientativo, sin oferta; no se recalculó) | MENOR: equipo de 9 en Amaris y composición de las células de BBVA |
+| v2.3 | 2026-12-14 | Maestro | Scrum Master | `maestro/cv-maestro.md` | — | MENOR: posicionamiento único como Scrum Master con background técnico y gestión de proyectos (titular y perfil) |
+| v2.3 | 2026-12-14 | Base por cargo | Scrum Master (principal) | `por-cargo/cv-base_scrum-master_v2.3.md` | — (no recalculado) | MENOR: propuesta de Elena a partir de 9 vacantes reales; habilidades en agilidad, base técnica y gestión de proyectos; BBVA reordenado. Es la base del CV principal en Word y PDF (local) |
 
 ## Postulaciones
 
@@ -37,3 +39,4 @@
 - 2026-12-11: LinkedIn no tenía logros en ninguna experiencia; las cifras salieron del portafolio. Pasar los logros del maestro a LinkedIn es la primera mejora.
 - 2026-12-12: la revisión de Elena bajó los puntajes de la v1.0 (75 y 81) a 74 y 75: las cifras de equipo ya no se presentan como individuales y el perfil de SM ya no dice "5 años como Scrum Master". Es más honesto y más defendible en la entrevista. Objetivos de búsqueda en `objetivos-busqueda.md`.
 - 2026-12-12: los certificados de trabajo son la fuente de fechas y cargos; corrigieron Globant (12/2021–03/2022, no 11/2021–09/2022) y Entelgy (hasta 08/2023). Un CV anterior usaba un cargo más alto que el del certificado: se usa el del certificado.
+- 2026-12-14: enfoque solo en Scrum Master. En 9 vacantes de Lima, el mercado pide de 2 a 5 años como SM, PSM I o CSM y métricas ágiles. La versión de IT PM queda como plan B.

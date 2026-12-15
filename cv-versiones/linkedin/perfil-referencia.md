@@ -163,7 +163,7 @@ Fuente: certificados y constancias de trabajo, diplomas y CVs anteriores de la p
 
 ### Mejoras sugeridas para LinkedIn
 1. **Agregar descripción a las 5 experiencias** con 3–5 logros (verbo + qué + cómo + resultado), copiados del CV maestro. Es la mejora de mayor impacto: hoy LinkedIn no muestra ningún resultado.
-2. **Titular** (máx. 220 caracteres), propuesta: `Scrum Master | IT Project Manager | SDLC · Agile (Scrum/Kanban) · Banca digital · Release management · IA aplicada a procesos`.
+2. **Titular** (máx. 220 caracteres; actualizado el 2026-12-14 con el enfoque solo en Scrum Master, propuesta de Elena): `Scrum Master con background técnico | Scrum · Kanban · Facilitación ágil | Gestión de proyectos (BSG, 98 PDU) | Banca digital y comercio exterior | IA aplicada | SCPO`.
 3. **Corregir el cargo de BBVA**: `Software Analyst – Solutions Development` (sin mayúsculas sostenidas ni salto de línea) y mencionar en la descripción los roles de Release Manager, Tech Lead e IT PM por proyecto.
 4. **Corregir fechas según tus certificados de trabajo:** Globant 12/2021 – 03/2022 (hoy dice 11/2021 – 09/2022) y Entelgy hasta 08/2023. Con eso desaparece la superposición.
 5. **Educación honesta**: cambiar "Grado en Ingeniería, IoT" de Cisco a *Curso de Internet de las cosas*, o pasarlo a Licencias. Mover *Product Owner (SCPO)* de EIGP a Licencias y certificaciones. Al no tener estudios superiores, tus certificaciones y logros son tu respaldo: que estén completas y con ID de credencial.
