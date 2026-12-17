@@ -34,12 +34,18 @@
 | v2.6 | 2026-12-14 | Base por cargo | Scrum Master (principal) | `archivo/cv-base_scrum-master_v2.6_retirado-2026-12-14.md` | — (no recalculado) | MENOR: Amaris y Entelgy actualizados; sin PDU |
 | v2.7 | 2026-12-14 | Maestro | Scrum Master | `maestro/cv-maestro.md` | — | MENOR: SEO en CORE; n8n, webhooks y bases de datos en la consultoría |
 | v2.7 | 2026-12-14 | Base por cargo | Scrum Master (principal) | `por-cargo/cv-base_scrum-master_v2.7.md` | — (no recalculado) | MENOR: redacción naturalizada y revisión ortográfica y gramatical. Base del CV principal en Word y PDF (local: `CV_Yefer_Garcia_Scrum_Master`) |
+| v1.0 | 2026-12-17 | Base por cargo | Tech Lead y Spec Driven Development | `por-cargo/cv-base_tech-lead_v1.0.md` | 78 en Tech Lead Frontend; 55 en Tech Lead genérico o backend (Elena, orientativo, sin oferta) | NUEVA: liderazgo técnico primero, con los mismos hechos del maestro v2.7. Revisada por Elena con correcciones de honestidad y corrector ortográfico. 2 páginas (local: `CV_Yefer_Garcia_Tech_Lead`) |
 
 ## Postulaciones
 
 | Fecha | Empresa | Cargo | Portal | Basado en | Carpeta | Puntaje ATS | Estado | Resultado | Próximo paso |
 |---|---|---|---|---|---|---|---|---|---|
-| | | | | | | | | | |
+| 2026-12-17 | CSTI Corp | Scrum Master / Product Owner Semi Senior | Bumeran | SM v2.7, aunque salió el adjunto antiguo del perfil | — | — | enviada | sin respuesta | Esperar respuesta |
+| 2026-12-17 | Inetum Perú | Scrum Master | Bumeran | SM v2.7 | — | — | enviada | sin respuesta | Esperar respuesta |
+| 2026-12-17 | Inetum Perú | Scrum Master con inglés | Bumeran | SM v2.7 | — | — | enviada | sin respuesta | Esperar respuesta |
+| 2026-12-17 | VASS | Scrum Master | LinkedIn | SM v2.7 | — | — | enviada | sin respuesta | Esperar respuesta |
+| 2026-12-17 | Prosegur | Jefe de proyectos multidisciplinarios Agile, no IT | LinkedIn | SM v2.7 | — | — | enviada | sin respuesta | Esperar respuesta |
+| — | San Fernando | Analista de Transformación, metodologías ágiles | LinkedIn con formulario externo | SM v2.7 | — | — | lista | — | La persona completa el formulario |
 
 ## Aprendizajes
 > ¿Qué versiones consiguen más entrevistas? ¿Qué cambios funcionaron?
@@ -50,3 +56,4 @@
 - 2026-12-14: enfoque solo en Scrum Master. En 9 vacantes de Lima, el mercado pide de 2 a 5 años como SM, PSM I o CSM y métricas ágiles. La versión de IT PM queda como plan B.
 - 2026-12-14: el último CV de la persona traía cifras sin respaldo (usuarios, plazos, disponibilidad, años como SM). Se mejoró su estructura y se agregó Amaris, pero solo con datos verificables; las cifras quedaron registradas en el maestro por si aparece un documento que las respalde.
 - 2026-12-14: la persona prefiere su propio estilo de redacción, con verbo en pasado, contexto de negocio y resultado en una frase. Pide no usar paréntesis y no poner etiquetas como "background técnico" o "gestión de proyectos" en el titular.
+- 2026-12-17: la persona decidió postular solo a Tech Lead, Spec Driven Development o Scrum Master, y nunca directamente a Project Manager. Se creó la base de Tech Lead. La de IT Project Manager v2.2 queda sin uso. En Bumeran, "Postularme" envía al instante el CV adjunto del perfil: hay que tenerlo al día antes de postular.
