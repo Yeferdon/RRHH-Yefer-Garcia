@@ -55,5 +55,24 @@
 - "¿Cómo convenciste a los demás?"
 - "Esa cifra me parece alta, ¿cómo la calculaste?"
 
+## Repreguntas exigentes por rol (🔴)
+Para el simulador en nivel `exigente`. Se usan después de una respuesta, cuando falta evidencia o precisión.
+
+**Scrum Master y facilitación ágil**
+1. "¿Qué métricas del equipo seguías y cómo cambiaron mientras estuviste?"
+2. "Dame un impedimento concreto que no pudiste resolver. ¿Qué hiciste entonces?"
+3. "Si el Product Owner insiste en meter trabajo a mitad del sprint, ¿qué haces exactamente?"
+4. "¿Cuál fue la retrospectiva más difícil que facilitaste y qué cambió después?"
+
+**Tech Lead y desarrollo**
+5. "¿Qué decisión técnica tomaste tú, no el arquitecto, y cuál fue su costo?"
+6. "Explícame la arquitectura de esa solución como si fuera una pizarra: componentes, datos y fallas."
+7. "¿Cómo revisabas los pull requests y qué rechazaste alguna vez?"
+8. "Ese tiempo de 7 a 4 segundos: ¿cómo lo mediste y qué cambiaste para lograrlo?"
+
+**Spec Driven Development e IA**
+9. "¿Cómo era una especificación en tu equipo y quién la aprobaba antes de construir?"
+10. "Cuando una IA generó código o una respuesta incorrecta, ¿cómo lo detectaron y qué cambiaron en el proceso?"
+
 ## Cierre
 - 🟢 ¿Tienes alguna pregunta para nosotros?

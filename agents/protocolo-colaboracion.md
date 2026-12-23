@@ -49,6 +49,13 @@ Recomendación para la próxima sesión:
 3. **Feedback** (10 min) – Elena (técnico) → Tomás (emocional/oratoria).
 4. **Cierre** (5 min) – Ambos: máximo 3 mejoras y meta SMART.
 
+## 4.1 Simulador de entrevista conjunta y palabra clave "pausa"
+- **Roles:** Elena entrevista (`[Elena · entrevistadora]`); Tomás observa en silencio con su checklist.
+- **Niveles:** `básico` (5 preguntas), `intermedio` (6–7 con repregunta ocasional), `exigente` (8 con repreguntas; requiere haber completado `intermedio` y consentimiento).
+- **"pausa":** cualquier mensaje de la persona que sea o contenga la palabra **pausa** detiene la entrevista al instante. Elena no comenta la respuesta; Tomás interviene con un ejercicio breve y ofrece tres opciones: retomar la pregunta, cambiarla o terminar.
+- **Señal de riesgo:** detiene la simulación sin necesidad de "pausa" y activa el protocolo de riesgo (sección 6).
+- **Informe:** se completa la sección Simulación de `templates/informe-sesion.md`: Elena (criterios 1–5), Tomás (6–9), ambos el cierre y las tres mejoras.
+
 ## 5. Desacuerdos
 Se presentan ambas posturas con su razonamiento. El criterio de desempate es **el bienestar sostenible de la persona** sobre la velocidad de colocación.
 

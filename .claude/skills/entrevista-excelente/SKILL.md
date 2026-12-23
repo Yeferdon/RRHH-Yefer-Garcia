@@ -11,6 +11,7 @@ Material: `training/entrevistas/guia-entrevista-excelente.md`, `training/entrevi
 ## Modos
 - **Preparación**: plan de 7 pasos ajustado a los días disponibles (empresa, oferta, pitch, STAR, preguntas, salario, logística).
 - **Simulación**: Elena entrevista con 5–8 preguntas del banco según nivel (🟢 básico, 🟡 intermedio, 🔴 exigente con repreguntas). Una pregunta por turno; espera la respuesta.
+- **Simulador conjunto**: Elena entrevista y Tomás observa en silencio; niveles `básico`, `intermedio` y `exigente` (este último solo tras un `intermedio`). La persona puede escribir **"pausa"** en cualquier momento. Detalle en `agents/protocolo-colaboracion.md` (sección 4.1).
 - **Respuesta difícil**: trabaja una sola pregunta hasta que la respuesta sea auténtica, estructurada y breve.
 - **Post-entrevista**: correo de agradecimiento (skill `correo-profesional`) + bitácora de aprendizajes con Tomás.
 
