@@ -4,6 +4,18 @@
 > Canales y tendencias: `training/bolsas-trabajo/lima-peru.md` (secciones 10 a 13).
 > Las historias STAR y las respuestas a temas sensibles están en `historias-star.local.md`; las vacantes revisadas, en `vacantes-scrum-master.local.md` (ambos locales, no se suben).
 
+## 0. Actualización 2026-12-23: cuatro familias de cargos
+La persona amplió la búsqueda a cuatro familias. Nunca se postula directamente a Project Manager (decisión del 2026-12-17).
+
+| Familia | CV base | Títulos para alertas |
+|---|---|---|
+| Scrum Master | `por-cargo/cv-base_scrum-master_v2.7.md` | Scrum Master · Analista de Agilidad · Agile Facilitator |
+| Tech Lead | `por-cargo/cv-base_tech-lead_v1.0.md` | Tech Lead · Líder técnico · Tech Lead Frontend |
+| Desarrollo Web | `por-cargo/cv-base_desarrollo-web_v1.0.md` | Desarrollador Frontend · Frontend Developer · React Developer · Desarrollador Web |
+| Spec Driven Development e IA | `por-cargo/cv-base_sdd-ia_v1.0.md` | Spec Driven Development · AI Engineer · Agentic AI · Desarrollador de IA · Automatización con IA |
+
+Lote de vacantes encontrado el 2026-12-23: `postulaciones/lote-2026-12-23.md`. Las secciones 1 a 5 siguen vigentes para Scrum Master.
+
 ## 1. Cargo objetivo
 - **Único: Scrum Master con background técnico y conocimiento en Project Management** (decisión de la persona, 2026-12-14).
   - **Background técnico:** casi 2 años como desarrollador frontend (12/2021 – 08/2023) (Globant, CORE, Entelgy) y liderazgo técnico en BBVA: entiende el trabajo del equipo de desarrollo, CI/CD, pruebas y releases.
