@@ -58,6 +58,10 @@
 | — | Multiplica | AI Builder | LinkedIn | SDD e IA v1.0 | — | — | lista | — | La persona confirma trabajo presencial y qué responder sobre su sueldo actual |
 | — | Falabella | Full Stack de IA Aplicada | LinkedIn | SDD e IA v1.0 | — | — | lista | — | La persona confirma trabajo presencial y niveles de Python y SQL |
 | — | Rumbo | Tech Lead | LinkedIn | TL v1.0 | — | — | lista | — | La persona confirma sus años liderando equipos técnicos |
+| — | Multiplica | Líder de Desarrollo e Integraciones | LinkedIn | TL v1.0 | — | — | lista | — | El formulario de LinkedIn dio error el 2026-12-23; reintentar |
+| — | Quantia | Líder Técnico, Tech Lead | Bumeran | TL v1.0 | — | — | lista | — | La persona decide si se cambia el CV adjunto de Bumeran |
+| — | Sip | Tech Lead de Banca Digital, IA | Bumeran | TL v1.0 | — | — | lista | — | Encaje medio: pide Java y Flutter. Misma decisión sobre el CV adjunto |
+| — | A365 | Tech Lead Desarrollador Full Stack, GCP | Computrabajo | TL v1.0 | — | — | lista | — | La persona inicia sesión en Computrabajo. No pide título; brecha en Python y GCP |
 | — | San Fernando | Analista de Transformación, metodologías ágiles | LinkedIn con formulario externo | SM v2.7 | — | — | lista | — | La persona completa el formulario |
 
 ## Aprendizajes
