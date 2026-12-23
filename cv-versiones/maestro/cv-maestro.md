@@ -1,5 +1,5 @@
 <!--
-Versión: v2.7 · Fecha: 2026-12-14 · Fuentes: linkedin/perfil-referencia.md + documentos de la persona (certificados de trabajo, diplomas y CVs anteriores, revisados el 2026-12-12) + último CV de la persona (2026, compartido el 2026-12-14)
+Versión: v2.8 · Fecha: 2026-12-23 · Fuentes: linkedin/perfil-referencia.md + documentos de la persona (certificados de trabajo, diplomas y CVs anteriores, revisados el 2026-12-12) + último CV de la persona (2026, compartido el 2026-12-14)
 El CV maestro reúne TODA la experiencia y TODOS los logros (puede ser largo).
 Las versiones por cargo y por postulación se recortan desde aquí.
 Las marcas ⚠️ y [PENDIENTE] son datos por confirmar con la persona: NO se copian a una versión para enviar hasta resolverlos.
@@ -17,6 +17,7 @@ más de 300 horas-hombre reducidas y automatizadas, control con líneas de negoc
 Cambios desde v2.5 (MENOR): confirmado por la persona: en Amaris se trabajó bajo Spec Driven Development y se crearon modelos integrales de IA propios;
 en Entelgy dirigió la migración técnica del lector QR de web a nativo, autogestionando su frente y conduciendo los procesos. Los PDU no van en el CV (decisión de la persona).
 Cambios desde v2.6 (MENOR): en CORE, trabajo en el desarrollo SEO de la plataforma (confirmado por la persona). En la consultoría, n8n, webhooks y bases de datos propias.
+Cambios desde v2.7 (MENOR): proyecto propio del repositorio RRHH-Yefer-Garcia, construido bajo Spec Driven Development con OpenSpec y Claude Code (confirmado por la persona, 2026-12-23).
 Regla de cargos: se usa el cargo del certificado de trabajo (verificable por un reclutador). Los roles por proyecto van dentro de los logros.
 -->
 
@@ -37,6 +38,9 @@ Consultora tecnológica internacional. Cliente: gran empresa peruana de importac
 - Trabajamos bajo Spec Driven Development y creamos modelos integrales de inteligencia artificial propios (confirmado por la persona, 2026-12-14).
 - Coordiné el seguimiento y control con distintas líneas de negocio del grupo y llevé el control de los datos de las operaciones de transporte.
 - [PENDIENTE (opcional): duración de los sprints]
+
+**Proyecto propio: sistema multiagente de reinserción laboral** | Repositorio público en GitHub | 12/2026
+- Dirigí bajo Spec Driven Development, con OpenSpec y Claude Code, la construcción de un sistema de dos agentes de IA, un psicólogo laboral y una especialista en RR. HH., con 11 especificaciones validadas, propuestas de cambio archivadas y 7 skills reutilizables (confirmado por la persona, 2026-12-23).
 
 **Consultor de IA y automatización** | Profesional independiente | Lima (remoto) | 02/2026 – 09/2026
 Soluciones de inteligencia artificial y automatización para pequeñas y medianas empresas.
@@ -101,6 +105,7 @@ Banca digital (app móvil y web).
 |---|---|---|---|---|
 | Soluciones de IA y sistemas NestJS para una gran empresa de comercio exterior (cliente no nombrado), con un equipo de 9 personas | Amaris · 2026 | Scrum, gestión de proyectos, IA, NestJS | ✅ 9 personas | Persona |
 | Digitalización y automatización de un proceso manual de comercio exterior: más de 300 horas-hombre reducidas y automatizadas; control con líneas de negocio y de datos de operaciones de transporte | Amaris · 2026 | Automatización de procesos, transformación digital, stakeholders | ✅ +300 horas-hombre | Persona |
+| Sistema multiagente de reinserción laboral dirigido bajo SDD con OpenSpec y Claude Code: 11 specs validadas, cambios archivados, 7 skills | Proyecto propio · 2026 | Spec Driven Development, agentes de IA | ✅ 11 specs, 7 skills | Repositorio público |
 | Automatización de reportes, inventario, WhatsApp y pedidos para pymes | Independiente · 2026 | Automatización, integraciones, datos | ❌ | Persona |
 | Sistema de agentes de IA con planificación y revisión previa | Independiente · 2026 | Agentes de IA, diseño de procesos | ❌ | Persona |
 | App móvil de finanzas personales | Independiente · 2026 | Desarrollo móvil | ❌ | Persona |

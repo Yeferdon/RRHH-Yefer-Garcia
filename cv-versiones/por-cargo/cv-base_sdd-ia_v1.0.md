@@ -1,15 +1,15 @@
 <!--
 Versión: v1.0 · Fecha: 2026-12-23 · Tipo: base por cargo · Cargo objetivo: Spec Driven Development, desarrollo con IA y agentes
-Basado en: maestro/cv-maestro.md v2.7 y el estilo de redacción de la persona. Extensión: 2 páginas.
+Basado en: maestro/cv-maestro.md v2.8 y el estilo de redacción de la persona. Extensión: 2 páginas.
 Motivo: la persona pidió postular a puestos que incluyan Spec Driven Development (2026-12-23). La base de Tech Lead v1.0 lo menciona,
 pero los avisos de SDD y de IA priorizan agentes, especificaciones y automatización: esta versión pone eso primero.
 Mercado (búsqueda del 2026-12-23): casi ningún aviso usa "Spec Driven Development" como título; aparece como requisito en roles de
 "AI Engineer", "Agentic AI Engineer" o "Software Engineer, Spec-Driven AI Development", muchos remotos para LatAm y en inglés.
 Revisión de Elena (2026-12-23):
-- NUEVO, por confirmar con la persona: el proyecto propio de este repositorio, construido con OpenSpec y Claude Code. Los datos son
-  verificables en el repositorio, que es público: 11 especificaciones validadas, cambios archivados, 7 skills, 2 agentes. La redacción
-  dice "dirigí" porque la persona definió los requisitos y el contenido lo generaron agentes de IA, que es justamente SDD con IA.
-  Si la persona no quiere mostrarlo, se quita el bloque "Proyecto propio" y el resto del CV no cambia.
+- Proyecto propio de este repositorio, construido con OpenSpec y Claude Code: CONFIRMADO por la persona el 2026-12-23 y agregado al
+  maestro v2.8. Los datos son verificables en el repositorio público: 11 especificaciones validadas, cambios archivados, 7 skills,
+  2 agentes. La redacción dice "dirigí" porque la persona definió los requisitos y el contenido lo generaron agentes de IA, que es
+  justamente SDD con IA. En la entrevista, explicarlo así: qué pidió, cómo se especificó, cómo se validó y qué se corrigió.
 - Python, LangChain, LangGraph, RAG y evaluaciones de LLM no aparecen en el maestro: NO se incluyen.
 Brechas frente a avisos de IA y SDD: Python, frameworks de agentes como LangGraph o CrewAI, RAG, evaluación de LLM, 4 o más años de
 ingeniería backend, inglés B2 o superior. Compite mejor en roles de SDD con TypeScript o Node.js, automatización con IA para negocio
