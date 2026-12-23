@@ -20,7 +20,7 @@ Desarrollador Web Frontend | React · TypeScript · LitElement | Banca digital
 {{UBICACION}} · {{TELEFONO}} · {{CORREO}} · {{LINKEDIN}} · portafolio en `../datos-contacto.local.md`
 
 **PERFIL PROFESIONAL**
-Desarrollador web frontend desde 2021, con experiencia en Globant, CORE, Entelgy y BBVA en Perú. Migré a React el portal corporativo de Compañía de Minas Buenaventura con mejor rendimiento y SEO, llevé el lector QR de la app de BBVA de web a nativo y, en BBVA, diseñé y lideré con LitElement y GraphQL los simuladores de tokenización OTP. Los flujos de préstamos que rediseñé fueron la primera funcionalidad de la app con el 100 % de los criterios de accesibilidad WCAG. Hoy trabajo bajo Spec Driven Development con sistemas en NestJS e inteligencia artificial en Amaris Consulting, lo que me da una visión completa del ciclo de entrega.
+Desarrollador web frontend desde 2021, con experiencia en Globant, CORE, Entelgy y BBVA en Perú. Migré a React el portal corporativo de Compañía de Minas Buenaventura con mejor rendimiento y SEO, llevé el lector QR de la app de BBVA de web a nativo y, en BBVA, diseñé y lideré con LitElement y GraphQL los simuladores de tokenización OTP. Los flujos de préstamos que rediseñé fueron la primera funcionalidad de la app con el 100 % de los criterios de accesibilidad WCAG propuestos. Hoy trabajo bajo Spec Driven Development con sistemas en NestJS e inteligencia artificial en Amaris Consulting, lo que me da una visión completa del ciclo de entrega.
 
 **COMPETENCIAS CLAVE**
 - Frontend: HTML5 · JavaScript · TypeScript · React · Next.js · Angular · LitElement · Polymer · web components

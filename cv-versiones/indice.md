@@ -48,6 +48,16 @@
 | 2026-12-17 | Inetum Perú | Scrum Master con inglés | Bumeran | SM v2.7 | — | — | enviada | sin respuesta | Esperar respuesta |
 | 2026-12-17 | VASS | Scrum Master | LinkedIn | SM v2.7 | — | — | enviada | sin respuesta | Esperar respuesta |
 | 2026-12-17 | Prosegur | Jefe de proyectos multidisciplinarios Agile, no IT | LinkedIn | SM v2.7 | — | — | enviada | sin respuesta | Esperar respuesta |
+| 2026-12-23 | Entelgy | Desarrollador Frontend, CELLS | LinkedIn | Web v1.0 | — | — | enviada | sin respuesta | Esperar respuesta |
+| 2026-12-23 | Multiplica | Desarrollador Web Components | LinkedIn | Web v1.0 | — | — | enviada | sin respuesta | Esperar respuesta |
+| 2026-12-23 | Canvia | Scrum Master | Bumeran | SM v2.7 | — | — | enviada | sin respuesta | Esperar respuesta |
+| 2026-12-23 | Sapiens | Scrum Master, remoto | Bumeran | SM v2.7 | — | — | enviada | sin respuesta | Encaje bajo: pide más de 5 años como SM |
+| — | Indra | Desarrollador CELLS y Angular, remoto | LinkedIn | Web v1.0 | — | — | lista | — | La persona confirma su tiempo con CELLS y si usó Gema |
+| — | EVOL | Desarrollador Full Stack, React y Node | LinkedIn | Web v1.0 | — | — | lista | — | La persona confirma años por tecnología y autoriza el uso de sus datos |
+| — | Indra | Fullstack Developer IA Semi Senior | LinkedIn | SDD e IA v1.0 | — | — | lista | — | La persona confirma años por tecnología y disponibilidad |
+| — | Multiplica | AI Builder | LinkedIn | SDD e IA v1.0 | — | — | lista | — | La persona confirma trabajo presencial y qué responder sobre su sueldo actual |
+| — | Falabella | Full Stack de IA Aplicada | LinkedIn | SDD e IA v1.0 | — | — | lista | — | La persona confirma trabajo presencial y niveles de Python y SQL |
+| — | Rumbo | Tech Lead | LinkedIn | TL v1.0 | — | — | lista | — | La persona confirma sus años liderando equipos técnicos |
 | — | San Fernando | Analista de Transformación, metodologías ágiles | LinkedIn con formulario externo | SM v2.7 | — | — | lista | — | La persona completa el formulario |
 
 ## Aprendizajes

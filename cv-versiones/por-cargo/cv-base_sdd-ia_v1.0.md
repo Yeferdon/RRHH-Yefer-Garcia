@@ -40,7 +40,7 @@ Profesional de desarrollo de software con base frontend y experiencia aplicando 
 - Combiné la dirección técnica con la redacción de historias de usuario y el coaching ágil en la creación de modelos propios e integrales de inteligencia artificial y de sistemas en NestJS.
 - Coordiné el seguimiento con distintas líneas de negocio del grupo y gestioné el control de los datos de las operaciones de transporte.
 
-**Proyecto propio: sistema multiagente de reinserción laboral** | Repositorio público en GitHub | 12/2026
+**Proyecto propio: sistema multiagente de reinserción laboral** | GitHub | 12/2026
 - Dirigí bajo Spec Driven Development, con OpenSpec y Claude Code, la construcción de un sistema de dos agentes de IA, un psicólogo laboral y una especialista en RR. HH., con 11 especificaciones validadas, propuestas de cambio archivadas y 7 skills reutilizables.
 
 **Consultor de IA y automatización** | Profesional independiente | 02/2026 – 09/2026
@@ -62,8 +62,11 @@ Profesional de desarrollo de software con base frontend y experiencia aplicando 
 - Reduje en un 35 % los tiempos operativos de los equipos de ingeniería con scripts de automatización en Bash que diseñé y desplegué para configurar entornos nativos y web.
 - Asumí de forma autogestionada la migración técnica del lector QR de la app bancaria de web a nativo con LitElement y Swift; quedó integrado al 100 % con los estándares de calidad y sin deuda técnica.
 
-**Desarrollador Frontend** | CORE – Comunicación Responsable | 04/2022 – 08/2022 · **Web UI Developer** | Globant | 12/2021 – 03/2022
-- Lideré el frontend de la migración del portal corporativo SIB de Compañía de Minas Buenaventura a React, PHP y HTML5, con mejor rendimiento web y SEO; en Globant implementé Gitflow en el 80 % de los repositorios principales de StarMeUp.
+**Desarrollador Frontend** | CORE – Comunicación Responsable | 04/2022 – 08/2022
+- Lideré el frontend de la migración del portal corporativo SIB de Compañía de Minas Buenaventura a React, PHP y HTML5, con mejor rendimiento web y SEO.
+
+**Web UI Developer** | Globant | 12/2021 – 03/2022
+- Implementé Gitflow en el 80 % de los repositorios principales de StarMeUp.
 
 **FORMACIÓN Y CERTIFICACIONES**
 - Bootcamp de Desarrollo Web Fullstack de 450 horas | Silabuz, con PNUD y OIT | 2021 – 2022
