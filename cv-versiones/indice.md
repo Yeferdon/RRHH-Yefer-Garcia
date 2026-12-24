@@ -52,15 +52,15 @@
 | 2026-12-23 | Multiplica | Desarrollador Web Components | LinkedIn | Web v1.0 | — | — | enviada | sin respuesta | Esperar respuesta |
 | 2026-12-23 | Canvia | Scrum Master | Bumeran | SM v2.7 | — | — | enviada | sin respuesta | Esperar respuesta |
 | 2026-12-23 | Sapiens | Scrum Master, remoto | Bumeran | SM v2.7 | — | — | enviada | sin respuesta | Encaje bajo: pide más de 5 años como SM |
-| 2026-12-23 | Quantia | Líder Técnico, Tech Lead | Bumeran | TL v1.0 | — | — | enviada | sin respuesta | Faltan 4 preguntas de la empresa: la persona confirma disponibilidad |
-| 2026-12-23 | Sip | Tech Lead de Banca Digital, IA | Bumeran | TL v1.0 | — | — | enviada | sin respuesta | Faltan 5 preguntas de la empresa: años como líder técnico, Java, Flutter y SQL |
-| — | Indra | Desarrollador CELLS y Angular, remoto | LinkedIn | Web v1.0 | — | — | lista | — | La persona confirma su tiempo con CELLS y si usó Gema |
-| — | EVOL | Desarrollador Full Stack, React y Node | LinkedIn | Web v1.0 | — | — | lista | — | La persona confirma años por tecnología y autoriza el uso de sus datos |
-| — | Indra | Fullstack Developer IA Semi Senior | LinkedIn | SDD e IA v1.0 | — | — | lista | — | La persona confirma años por tecnología y disponibilidad |
-| — | Multiplica | AI Builder | LinkedIn | SDD e IA v1.0 | — | — | lista | — | La persona confirma trabajo presencial y qué responder sobre su sueldo actual |
-| — | Falabella | Full Stack de IA Aplicada | LinkedIn | SDD e IA v1.0 | — | — | lista | — | La persona confirma trabajo presencial y niveles de Python y SQL |
-| — | Rumbo | Tech Lead | LinkedIn | TL v1.0 | — | — | lista | — | La persona confirma sus años liderando equipos técnicos |
-| — | Multiplica | Líder de Desarrollo e Integraciones | LinkedIn | TL v1.0 | — | — | lista | — | El formulario de LinkedIn dio error el 2026-12-23; reintentar |
+| 2026-12-23 | Quantia | Líder Técnico, Tech Lead | Bumeran | TL v1.0 | — | — | enviada | sin respuesta | Preguntas de la empresa respondidas el 2026-12-24; esperar respuesta |
+| 2026-12-23 | Sip | Tech Lead de Banca Digital, IA | Bumeran | TL v1.0 | — | — | enviada | sin respuesta | Preguntas de la empresa respondidas el 2026-12-24; esperar respuesta |
+| 2026-12-24 | Indra | Desarrollador CELLS y Angular, remoto | LinkedIn | Web v1.0 | — | — | enviada | sin respuesta | Esperar respuesta |
+| 2026-12-24 | Indra | Fullstack Developer IA Semi Senior | LinkedIn | SDD e IA v1.0 | — | — | enviada | sin respuesta | Esperar respuesta |
+| 2026-12-24 | Multiplica | AI Builder | LinkedIn | SDD e IA v1.0 | — | — | enviada | sin respuesta | Esperar respuesta |
+| 2026-12-24 | Falabella | Full Stack de IA Aplicada | LinkedIn | SDD e IA v1.0 | — | — | enviada | sin respuesta | Esperar respuesta |
+| 2026-12-24 | Multiplica | Líder de Desarrollo e Integraciones | LinkedIn | TL v1.0 | — | — | enviada | sin respuesta | Esperar respuesta |
+| — | EVOL | Desarrollador Full Stack, React y Node | LinkedIn | Web v1.0 | — | — | archivada | — | No se postuló: la persona la descartó el 2026-12-24 |
+| — | Rumbo | Tech Lead | LinkedIn | TL v1.0 | — | — | archivada | — | No se postuló: el aviso ya no acepta solicitudes al 2026-12-24 |
 | — | A365 | Tech Lead Desarrollador Full Stack, GCP | Computrabajo | TL v1.0 | — | — | lista | — | La persona inicia sesión en Computrabajo. No pide título; brecha en Python y GCP |
 | — | San Fernando | Analista de Transformación, metodologías ágiles | LinkedIn con formulario externo | SM v2.7 | — | — | lista | — | La persona completa el formulario |
 
