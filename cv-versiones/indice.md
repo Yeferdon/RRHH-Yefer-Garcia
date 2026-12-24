@@ -59,6 +59,7 @@
 | 2026-12-24 | Multiplica | AI Builder | LinkedIn | SDD e IA v1.0 | — | — | enviada | sin respuesta | Esperar respuesta |
 | 2026-12-24 | Falabella | Full Stack de IA Aplicada | LinkedIn | SDD e IA v1.0 | — | — | enviada | sin respuesta | Esperar respuesta |
 | 2026-12-24 | Multiplica | Líder de Desarrollo e Integraciones | LinkedIn | TL v1.0 | — | — | enviada | sin respuesta | Esperar respuesta |
+| 2026-12-24 | KPaz | Líder Técnico, transferencias inmediatas | Web de KPaz, desde LinkedIn | [Adaptado de TL v1.0](postulaciones/2026-12-24_kpaz_lider-tecnico/cv.md) | — | — | enviada | sin respuesta | Repasar SQL Server, SOAP y CCE; esperar respuesta |
 | — | EVOL | Desarrollador Full Stack, React y Node | LinkedIn | Web v1.0 | — | — | archivada | — | No se postuló: la persona la descartó el 2026-12-24 |
 | — | Rumbo | Tech Lead | LinkedIn | TL v1.0 | — | — | archivada | — | No se postuló: el aviso ya no acepta solicitudes al 2026-12-24 |
 | — | A365 | Tech Lead Desarrollador Full Stack, GCP | Computrabajo | TL v1.0 | — | — | archivada | — | No se postuló: la persona la descartó el 2026-12-24 |
