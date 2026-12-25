@@ -60,10 +60,19 @@
 | 2026-12-24 | Falabella | Full Stack de IA Aplicada | LinkedIn | SDD e IA v1.0 | — | — | enviada | sin respuesta | Esperar respuesta |
 | 2026-12-24 | Multiplica | Líder de Desarrollo e Integraciones | LinkedIn | TL v1.0 | — | — | enviada | sin respuesta | Esperar respuesta |
 | 2026-12-24 | KPaz | Líder Técnico, transferencias inmediatas | Web de KPaz, desde LinkedIn | [Adaptado de TL v1.0](postulaciones/2026-12-24_kpaz_lider-tecnico/cv.md) | — | — | enviada | sin respuesta | Repasar SQL Server, SOAP y CCE; esperar respuesta |
+| 2026-12-24 | Inetum | FrontEnd Developer | LinkedIn | Web v1.0 | — | — | enviada | sin respuesta | Esperar respuesta |
+| 2026-12-24 | CSTI Corp | Desarrollador Full Stack TypeScript, NestJS y React | Bumeran | Web v1.0 | — | — | enviada | sin respuesta | Preguntas respondidas; esperar respuesta |
+| 2026-12-24 | CSTI Corp | Senior Frontend Engineer, React, Next.js y TypeScript | Bumeran | Web v1.0 | — | — | enviada | sin respuesta | Preguntas respondidas; esperar respuesta |
+| 2026-12-24 | Indra | Desarrollador Frontend React, remoto | Bumeran | Web v1.0 | — | — | enviada | sin respuesta | Aviso antiguo; preguntas respondidas; esperar respuesta |
+| 2026-12-24 | BCP | AI Engineer | LinkedIn | SDD e IA v1.0 | — | — | enviada | sin respuesta | Pide bachiller; esperar respuesta |
+| 2026-12-24 | Zoluxiones | Programador de Integración de IA Semi Senior | Bumeran | SDD e IA v1.0 | — | — | enviada | sin respuesta | Aviso antiguo y pide bachiller; preguntas respondidas; esperar respuesta |
+| 2026-12-24 | Solvo | Prompt Engineer, remoto | LinkedIn | SDD e IA v1.0 | — | — | enviada | sin respuesta | El aviso pide además un formulario con CV en inglés: lo decide la persona |
 | — | EVOL | Desarrollador Full Stack, React y Node | LinkedIn | Web v1.0 | — | — | archivada | — | No se postuló: la persona la descartó el 2026-12-24 |
 | — | Rumbo | Tech Lead | LinkedIn | TL v1.0 | — | — | archivada | — | No se postuló: el aviso ya no acepta solicitudes al 2026-12-24 |
 | — | A365 | Tech Lead Desarrollador Full Stack, GCP | Computrabajo | TL v1.0 | — | — | archivada | — | No se postuló: la persona la descartó el 2026-12-24 |
 | — | San Fernando | Analista de Transformación, metodologías ágiles | LinkedIn con formulario externo | SM v2.7 | — | — | lista | — | La persona completa el formulario |
+| — | Coforge | Senior Fullstack, NestJS y React | Web de Coforge, desde LinkedIn | SDD e IA v1.0 | — | — | lista | — | Formulario lleno; la persona ingresa el código de verificación que llegó a su correo |
+| — | WIN | Especialista de Inteligencia Artificial | Web de WIN, desde LinkedIn | SDD e IA v1.0 | — | — | lista | — | Exige crear una cuenta con contraseña: la completa la persona |
 
 ## Aprendizajes
 > ¿Qué versiones consiguen más entrevistas? ¿Qué cambios funcionaron?
